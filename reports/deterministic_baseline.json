@@ -1,0 +1,633 @@
+{
+  "baseline_ok": 15,
+  "baseline_total": 15,
+  "fp_rejected": 0,
+  "fp_total": 60,
+  "type_usage": {
+    "basico": [
+      "boolean",
+      "datetime",
+      "int",
+      "string"
+    ],
+    "biblio": [
+      "boolean",
+      "date",
+      "datetime",
+      "int",
+      "string"
+    ],
+    "northwind": [
+      "blob",
+      "boolean",
+      "date",
+      "datetime",
+      "float",
+      "int",
+      "string"
+    ],
+    "innova": [
+      "date",
+      "datetime",
+      "int",
+      "string"
+    ],
+    "postulaciones": [
+      "boolean",
+      "date",
+      "datetime",
+      "float",
+      "int",
+      "string"
+    ]
+  },
+  "baseline": [
+    {
+      "schema": "basico",
+      "db": "mysql",
+      "tables": 6,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "basico",
+      "db": "postgres",
+      "tables": 6,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "basico",
+      "db": "sqlite",
+      "tables": 6,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "biblio",
+      "db": "mysql",
+      "tables": 10,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "biblio",
+      "db": "postgres",
+      "tables": 10,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "biblio",
+      "db": "sqlite",
+      "tables": 10,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "northwind",
+      "db": "mysql",
+      "tables": 8,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "northwind",
+      "db": "postgres",
+      "tables": 8,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "northwind",
+      "db": "sqlite",
+      "tables": 8,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "innova",
+      "db": "mysql",
+      "tables": 19,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "innova",
+      "db": "postgres",
+      "tables": 19,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "innova",
+      "db": "sqlite",
+      "tables": 19,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "postulaciones",
+      "db": "mysql",
+      "tables": 22,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "postulaciones",
+      "db": "postgres",
+      "tables": 22,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    },
+    {
+      "schema": "postulaciones",
+      "db": "sqlite",
+      "tables": 22,
+      "is_valid": true,
+      "composite_ta": 1.0,
+      "full_schema": 1.0,
+      "axes": {
+        "table": 1.0,
+        "column": 1.0,
+        "type": 1.0,
+        "pk": 1.0,
+        "fk": 1.0
+      }
+    }
+  ],
+  "fp_suite": [
+    {
+      "schema": "basico",
+      "db": "mysql",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "mysql",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "mysql",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "mysql",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "postgres",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "postgres",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "postgres",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "postgres",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "sqlite",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "sqlite",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "sqlite",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "basico",
+      "db": "sqlite",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "mysql",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "mysql",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "mysql",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "mysql",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "postgres",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "postgres",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "postgres",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "postgres",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "sqlite",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "sqlite",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "sqlite",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "biblio",
+      "db": "sqlite",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "mysql",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "mysql",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "mysql",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "mysql",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "postgres",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "postgres",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "postgres",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "postgres",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "sqlite",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "sqlite",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "sqlite",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "northwind",
+      "db": "sqlite",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "mysql",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "mysql",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "mysql",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "mysql",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "postgres",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "postgres",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "postgres",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "postgres",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "sqlite",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "sqlite",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "sqlite",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "innova",
+      "db": "sqlite",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "mysql",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "mysql",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "mysql",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "mysql",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "postgres",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "postgres",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "postgres",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "postgres",
+      "variant": "reorder_tables",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "sqlite",
+      "variant": "alias_types",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "sqlite",
+      "variant": "inline_pk",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "sqlite",
+      "variant": "reorder_columns",
+      "accepted": true
+    },
+    {
+      "schema": "postulaciones",
+      "db": "sqlite",
+      "variant": "reorder_tables",
+      "accepted": true
+    }
+  ]
+}

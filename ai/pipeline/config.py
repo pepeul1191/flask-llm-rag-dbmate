@@ -76,6 +76,14 @@ class PipelineConfig:
         "drop_pk",
         "drop_fk",
         "rename_table",
+        "add_table",
+        "add_column",
+        "wrong_fk_target",
+        "bad_composite_pk",
+        "nullability_flip",
+        "drop_column+change_type",
+        "drop_fk+add_column",
+        "drop_pk+nullability_flip",
     ])
     include_clean_baseline: bool = True
 

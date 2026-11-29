@@ -1,6 +1,7 @@
 # ai/services/evaluation.py
 import logging
 from ai.services.structural_validator import ValidationReport
+from ai.models.schema import ColumnSchema, TableSchema
 
 logger = logging.getLogger(__name__)
 
@@ -121,5 +122,52 @@ def inject_errors(schema, error_types: list[str]):
       table = mutated.tables.pop(old)
       table.name = table.name + '_x'
       mutated.tables[table.name.lower()] = table
+    elif etype == 'add_column':
+      # Columna espuria en la primera tabla
+      for t in mutated.tables.values():
+        t.columns['injected_col'] = ColumnSchema(name='injected_col',
+                                                 type='int')
+        break
+    elif etype == 'add_table':
+      # Tabla espuria
+      new_t = TableSchema(name='injected_table')
+      new_t.columns['id'] = ColumnSchema(name='id', type='int', is_pk=True,
+                                         is_nullable=False)
+      mutated.add_table(new_t)
+    elif etype == 'wrong_fk_target':
+      # Repuntar la primera FK a otra tabla existente
+      for t in mutated.tables.values():
+        if not t.foreign_keys:
+          continue
+        fk = t.foreign_keys[0]
+        candidates = [
+          o for o in mutated.tables.values()
+          if o.name.lower() not in (t.name.lower(), fk.ref_table.lower())
+        ]
+        if candidates:
+          target = candidates[0]
+          pk_cols = [c for c in target.columns.values() if c.is_pk]
+          fk.ref_table = target.name
+          fk.ref_column = pk_cols[0].name if pk_cols else next(iter(target.columns))
+          break
+    elif etype == 'bad_composite_pk':
+      # Ensanchar una PK simple con una columna incorrecta
+      for t in mutated.tables.values():
+        pks = [c for c in t.columns.values() if c.is_pk]
+        non_pks = [c for c in t.columns.values() if not c.is_pk]
+        if len(pks) == 1 and non_pks:
+          non_pks[0].is_pk = True
+          break
+    elif etype == 'nullability_flip':
+      # Invertir el flag NULL de una columna no-PK
+      for t in mutated.tables.values():
+        flipped = False
+        for c in t.columns.values():
+          if not c.is_pk:
+            c.is_nullable = not c.is_nullable
+            flipped = True
+            break
+        if flipped:
+          break
 
   return mutated

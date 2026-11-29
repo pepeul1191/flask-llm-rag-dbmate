@@ -31,24 +31,40 @@ SCHEMAS = [
     "postulaciones",
 ]
 ERROR_TYPES = [
-    "drop_table",
+"drop_table",
     "drop_column",
     "change_type",
     "drop_pk",
     "drop_fk",
     "rename_table",
+    "add_table",
+    "add_column",
+    "wrong_fk_target",
+    "bad_composite_pk",
+    "nullability_flip",
+    "drop_column+change_type",
+    "drop_fk+add_column",
+    "drop_pk+nullability_flip",
 ]
 DB_TYPE = "sqlite"
 OUT_DIR = "reports"
 PIPELINE_OUT = "./tmp/pipeline_results"
 
 SHORT = {
-    "drop_table":   "dTable",
+"drop_table":   "dTable",
     "drop_column":  "dCol",
     "change_type":  "cType",
     "drop_pk":      "dPK",
     "drop_fk":      "dFK",
     "rename_table": "rTable",
+    "add_table":        "aTable",
+    "add_column":       "aCol",
+    "wrong_fk_target":  "wFKt",
+    "bad_composite_pk": "bCPK",
+    "nullability_flip": "nFlip",
+    "drop_column+change_type": "dCol+cType",
+    "drop_fk+add_column":      "dFK+aCol",
+    "drop_pk+nullability_flip": "dPK+nFlip",
 }
 
 

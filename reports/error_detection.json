@@ -7,9 +7,17 @@
       "drop_pk": 1.0,
       "drop_fk": 1.0,
       "rename_table": 1.0,
+      "add_table": 1.0,
+      "add_column": 1.0,
+      "wrong_fk_target": 1.0,
+      "bad_composite_pk": 1.0,
+      "nullability_flip": 1.0,
+      "drop_column+change_type": 1.0,
+      "drop_fk+add_column": 1.0,
+      "drop_pk+nullability_flip": 1.0,
       "clean_FP": 0,
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -24,9 +32,17 @@
       "drop_pk": 1.0,
       "drop_fk": 1.0,
       "rename_table": 1.0,
+      "add_table": 1.0,
+      "add_column": 1.0,
+      "wrong_fk_target": 1.0,
+      "bad_composite_pk": 1.0,
+      "nullability_flip": 1.0,
+      "drop_column+change_type": 1.0,
+      "drop_fk+add_column": 1.0,
+      "drop_pk+nullability_flip": 1.0,
       "clean_FP": 0,
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -41,9 +57,17 @@
       "drop_pk": 1.0,
       "drop_fk": 1.0,
       "rename_table": 1.0,
+      "add_table": 1.0,
+      "add_column": 1.0,
+      "wrong_fk_target": 1.0,
+      "bad_composite_pk": 1.0,
+      "nullability_flip": 1.0,
+      "drop_column+change_type": 1.0,
+      "drop_fk+add_column": 1.0,
+      "drop_pk+nullability_flip": 1.0,
       "clean_FP": 0,
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -58,9 +82,17 @@
       "drop_pk": 1.0,
       "drop_fk": 1.0,
       "rename_table": 1.0,
+      "add_table": 1.0,
+      "add_column": 1.0,
+      "wrong_fk_target": 1.0,
+      "bad_composite_pk": 1.0,
+      "nullability_flip": 1.0,
+      "drop_column+change_type": 1.0,
+      "drop_fk+add_column": 1.0,
+      "drop_pk+nullability_flip": 1.0,
       "clean_FP": 0,
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -75,9 +107,17 @@
       "drop_pk": 1.0,
       "drop_fk": 1.0,
       "rename_table": 1.0,
+      "add_table": 1.0,
+      "add_column": 1.0,
+      "wrong_fk_target": 1.0,
+      "bad_composite_pk": 1.0,
+      "nullability_flip": 1.0,
+      "drop_column+change_type": 1.0,
+      "drop_fk+add_column": 1.0,
+      "drop_pk+nullability_flip": 1.0,
       "clean_FP": 0,
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -88,8 +128,8 @@
   },
   "raw": {
     "basico": {
-      "run_id": "20261030_215446_llama3.2_errors",
-      "input": "/tmp/pipeline_puml_c3qzjskc",
+      "run_id": "20261129_172254_llama3.2_errors",
+      "input": "/tmp/pipeline_puml_g5cfnf2j",
       "puml": "modelo.puml",
       "db_type": "sqlite",
       "per_error_type": {
@@ -134,10 +174,58 @@
           "FN": 0,
           "FP": 0,
           "skipped": 0
+        },
+        "add_table": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "wrong_fk_target": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "bad_composite_pk": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_column+change_type": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_fk+add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_pk+nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
         }
       },
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -386,12 +474,334 @@
               "matched_fks": 7
             }
           }
+        },
+        {
+          "error_type": "add_table",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [
+              "injected_table"
+            ],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 7,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 34,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 6,
+              "expected_fks": 7,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "users": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 35,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 6,
+              "expected_fks": 7,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "wrong_fk_target",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "roles",
+                "diffs": [
+                  {
+                    "missing": [
+                      "system_id",
+                      "systems",
+                      "id"
+                    ]
+                  },
+                  {
+                    "extra": [
+                      "system_id",
+                      "users",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 34,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 6,
+              "expected_fks": 7,
+              "matched_fks": 6
+            }
+          }
+        },
+        {
+          "error_type": "bad_composite_pk",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "users",
+                "expected": [
+                  "id"
+                ],
+                "generated": [
+                  "id",
+                  "username"
+                ]
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 34,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 5,
+              "expected_fks": 7,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "users": [
+                {
+                  "column": "username",
+                  "expected": true,
+                  "generated": false
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 34,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 6,
+              "expected_fks": 7,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "drop_column+change_type",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {
+              "users": [
+                "username"
+              ]
+            },
+            "extra_columns": {},
+            "type_mismatches": {
+              "users": [
+                {
+                  "column": "id",
+                  "expected": "int",
+                  "generated": "blob"
+                }
+              ]
+            },
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 33,
+              "matched_columns": 33,
+              "expected_types": 33,
+              "matched_types": 32,
+              "expected_pks": 6,
+              "matched_pks": 6,
+              "expected_fks": 7,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "drop_fk+add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "users": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "roles",
+                "diffs": [
+                  {
+                    "missing": [
+                      "system_id",
+                      "systems",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 35,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 6,
+              "expected_fks": 7,
+              "matched_fks": 6
+            }
+          }
+        },
+        {
+          "error_type": "drop_pk+nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "users",
+                "expected": [
+                  "id"
+                ],
+                "generated": []
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "users": [
+                {
+                  "column": "id",
+                  "expected": false,
+                  "generated": true
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 6,
+              "generated_tables": 6,
+              "matched_tables": 6,
+              "expected_columns": 34,
+              "generated_columns": 34,
+              "matched_columns": 34,
+              "expected_types": 34,
+              "matched_types": 34,
+              "expected_pks": 6,
+              "matched_pks": 5,
+              "expected_fks": 7,
+              "matched_fks": 7
+            }
+          }
         }
       ],
       "timings": {
         "inject_and_validate": {
-          "seconds_mean": 0.004,
-          "seconds_total": 0.004,
+          "seconds_mean": 0.008,
+          "seconds_total": 0.008,
           "n_runs": 1
         },
         "measure_detection": {
@@ -400,14 +810,14 @@
           "n_runs": 1
         },
         "__total__": {
-          "seconds": 0.004
+          "seconds": 0.008
         }
       },
       "summary_path": null
     },
     "biblio": {
-      "run_id": "20261030_215446_llama3.2_errors",
-      "input": "/tmp/pipeline_puml_d9m0a5ys",
+      "run_id": "20261129_172254_llama3.2_errors",
+      "input": "/tmp/pipeline_puml_snnp859f",
       "puml": "modelo.puml",
       "db_type": "sqlite",
       "per_error_type": {
@@ -452,10 +862,58 @@
           "FN": 0,
           "FP": 0,
           "skipped": 0
+        },
+        "add_table": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "wrong_fk_target": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "bad_composite_pk": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_column+change_type": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_fk+add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_pk+nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
         }
       },
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -704,12 +1162,334 @@
               "matched_fks": 8
             }
           }
+        },
+        {
+          "error_type": "add_table",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [
+              "injected_table"
+            ],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 11,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 51,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 10,
+              "expected_fks": 9,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "users": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 52,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 10,
+              "expected_fks": 9,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "wrong_fk_target",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "users",
+                "diffs": [
+                  {
+                    "missing": [
+                      "country_id",
+                      "countries",
+                      "id"
+                    ]
+                  },
+                  {
+                    "extra": [
+                      "country_id",
+                      "devices",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 51,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 10,
+              "expected_fks": 9,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "bad_composite_pk",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "users",
+                "expected": [
+                  "id"
+                ],
+                "generated": [
+                  "id",
+                  "username"
+                ]
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 51,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 9,
+              "expected_fks": 9,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "users": [
+                {
+                  "column": "username",
+                  "expected": true,
+                  "generated": false
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 51,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 10,
+              "expected_fks": 9,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "drop_column+change_type",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {
+              "users": [
+                "username"
+              ]
+            },
+            "extra_columns": {},
+            "type_mismatches": {
+              "users": [
+                {
+                  "column": "id",
+                  "expected": "int",
+                  "generated": "blob"
+                }
+              ]
+            },
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 50,
+              "matched_columns": 50,
+              "expected_types": 50,
+              "matched_types": 49,
+              "expected_pks": 10,
+              "matched_pks": 10,
+              "expected_fks": 9,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "drop_fk+add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "users": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "users",
+                "diffs": [
+                  {
+                    "missing": [
+                      "country_id",
+                      "countries",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 52,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 10,
+              "expected_fks": 9,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "drop_pk+nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "users",
+                "expected": [
+                  "id"
+                ],
+                "generated": []
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "users": [
+                {
+                  "column": "id",
+                  "expected": false,
+                  "generated": true
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 10,
+              "generated_tables": 10,
+              "matched_tables": 10,
+              "expected_columns": 51,
+              "generated_columns": 51,
+              "matched_columns": 51,
+              "expected_types": 51,
+              "matched_types": 51,
+              "expected_pks": 10,
+              "matched_pks": 9,
+              "expected_fks": 9,
+              "matched_fks": 9
+            }
+          }
         }
       ],
       "timings": {
         "inject_and_validate": {
-          "seconds_mean": 0.004,
-          "seconds_total": 0.004,
+          "seconds_mean": 0.008,
+          "seconds_total": 0.008,
           "n_runs": 1
         },
         "measure_detection": {
@@ -718,14 +1498,14 @@
           "n_runs": 1
         },
         "__total__": {
-          "seconds": 0.004
+          "seconds": 0.008
         }
       },
       "summary_path": null
     },
     "innova": {
-      "run_id": "20261030_215446_llama3.2_errors",
-      "input": "/tmp/pipeline_puml_bxurj8b7",
+      "run_id": "20261129_172254_llama3.2_errors",
+      "input": "/tmp/pipeline_puml_fxd4xld8",
       "puml": "modelo.puml",
       "db_type": "sqlite",
       "per_error_type": {
@@ -770,10 +1550,58 @@
           "FN": 0,
           "FP": 0,
           "skipped": 0
+        },
+        "add_table": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "wrong_fk_target": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "bad_composite_pk": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_column+change_type": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_fk+add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_pk+nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
         }
       },
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -1022,12 +1850,334 @@
               "matched_fks": 10
             }
           }
+        },
+        {
+          "error_type": "add_table",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [
+              "injected_table"
+            ],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 20,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 78,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 19,
+              "expected_fks": 10,
+              "matched_fks": 10
+            }
+          }
+        },
+        {
+          "error_type": "add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "document_types": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 79,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 19,
+              "expected_fks": 10,
+              "matched_fks": 10
+            }
+          }
+        },
+        {
+          "error_type": "wrong_fk_target",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "carreres",
+                "diffs": [
+                  {
+                    "missing": [
+                      "carrere_grade_id",
+                      "carrere_grades",
+                      "id"
+                    ]
+                  },
+                  {
+                    "extra": [
+                      "carrere_grade_id",
+                      "document_types",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 78,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 19,
+              "expected_fks": 10,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "bad_composite_pk",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "document_types",
+                "expected": [
+                  "id"
+                ],
+                "generated": [
+                  "id",
+                  "name"
+                ]
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 78,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 18,
+              "expected_fks": 10,
+              "matched_fks": 10
+            }
+          }
+        },
+        {
+          "error_type": "nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "document_types": [
+                {
+                  "column": "name",
+                  "expected": true,
+                  "generated": false
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 78,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 19,
+              "expected_fks": 10,
+              "matched_fks": 10
+            }
+          }
+        },
+        {
+          "error_type": "drop_column+change_type",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {
+              "document_types": [
+                "name"
+              ]
+            },
+            "extra_columns": {},
+            "type_mismatches": {
+              "document_types": [
+                {
+                  "column": "id",
+                  "expected": "int",
+                  "generated": "blob"
+                }
+              ]
+            },
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 77,
+              "matched_columns": 77,
+              "expected_types": 77,
+              "matched_types": 76,
+              "expected_pks": 19,
+              "matched_pks": 19,
+              "expected_fks": 10,
+              "matched_fks": 10
+            }
+          }
+        },
+        {
+          "error_type": "drop_fk+add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "document_types": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "carreres",
+                "diffs": [
+                  {
+                    "missing": [
+                      "carrere_grade_id",
+                      "carrere_grades",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 79,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 19,
+              "expected_fks": 10,
+              "matched_fks": 9
+            }
+          }
+        },
+        {
+          "error_type": "drop_pk+nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "document_types",
+                "expected": [
+                  "id"
+                ],
+                "generated": []
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "document_types": [
+                {
+                  "column": "id",
+                  "expected": false,
+                  "generated": true
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 19,
+              "generated_tables": 19,
+              "matched_tables": 19,
+              "expected_columns": 78,
+              "generated_columns": 78,
+              "matched_columns": 78,
+              "expected_types": 78,
+              "matched_types": 78,
+              "expected_pks": 19,
+              "matched_pks": 18,
+              "expected_fks": 10,
+              "matched_fks": 10
+            }
+          }
         }
       ],
       "timings": {
         "inject_and_validate": {
-          "seconds_mean": 0.012,
-          "seconds_total": 0.012,
+          "seconds_mean": 0.013,
+          "seconds_total": 0.013,
           "n_runs": 1
         },
         "measure_detection": {
@@ -1036,14 +2186,14 @@
           "n_runs": 1
         },
         "__total__": {
-          "seconds": 0.012
+          "seconds": 0.013
         }
       },
       "summary_path": null
     },
     "northwind": {
-      "run_id": "20261030_215446_llama3.2_errors",
-      "input": "/tmp/pipeline_puml_0cui4o9f",
+      "run_id": "20261129_172254_llama3.2_errors",
+      "input": "/tmp/pipeline_puml_zwdx12xy",
       "puml": "modelo.puml",
       "db_type": "sqlite",
       "per_error_type": {
@@ -1088,10 +2238,58 @@
           "FN": 0,
           "FP": 0,
           "skipped": 0
+        },
+        "add_table": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "wrong_fk_target": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "bad_composite_pk": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_column+change_type": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_fk+add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_pk+nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
         }
       },
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -1340,12 +2538,334 @@
               "matched_fks": 8
             }
           }
+        },
+        {
+          "error_type": "add_table",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [
+              "injected_table"
+            ],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 9,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 76,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 8,
+              "expected_fks": 8,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "customers": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 77,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 8,
+              "expected_fks": 8,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "wrong_fk_target",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "employees",
+                "diffs": [
+                  {
+                    "missing": [
+                      "reports_to_id",
+                      "employees",
+                      "id"
+                    ]
+                  },
+                  {
+                    "extra": [
+                      "reports_to_id",
+                      "customers",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 76,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 8,
+              "expected_fks": 8,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "bad_composite_pk",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "customers",
+                "expected": [
+                  "id"
+                ],
+                "generated": [
+                  "company_name",
+                  "id"
+                ]
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 76,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 7,
+              "expected_fks": 8,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "customers": [
+                {
+                  "column": "company_name",
+                  "expected": true,
+                  "generated": false
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 76,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 8,
+              "expected_fks": 8,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "drop_column+change_type",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {
+              "customers": [
+                "company_name"
+              ]
+            },
+            "extra_columns": {},
+            "type_mismatches": {
+              "customers": [
+                {
+                  "column": "id",
+                  "expected": "int",
+                  "generated": "blob"
+                }
+              ]
+            },
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 75,
+              "matched_columns": 75,
+              "expected_types": 75,
+              "matched_types": 74,
+              "expected_pks": 8,
+              "matched_pks": 8,
+              "expected_fks": 8,
+              "matched_fks": 8
+            }
+          }
+        },
+        {
+          "error_type": "drop_fk+add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "customers": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "employees",
+                "diffs": [
+                  {
+                    "missing": [
+                      "reports_to_id",
+                      "employees",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 77,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 8,
+              "expected_fks": 8,
+              "matched_fks": 7
+            }
+          }
+        },
+        {
+          "error_type": "drop_pk+nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "customers",
+                "expected": [
+                  "id"
+                ],
+                "generated": []
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "customers": [
+                {
+                  "column": "id",
+                  "expected": false,
+                  "generated": true
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 8,
+              "generated_tables": 8,
+              "matched_tables": 8,
+              "expected_columns": 76,
+              "generated_columns": 76,
+              "matched_columns": 76,
+              "expected_types": 76,
+              "matched_types": 76,
+              "expected_pks": 8,
+              "matched_pks": 7,
+              "expected_fks": 8,
+              "matched_fks": 8
+            }
+          }
         }
       ],
       "timings": {
         "inject_and_validate": {
-          "seconds_mean": 0.006,
-          "seconds_total": 0.006,
+          "seconds_mean": 0.011,
+          "seconds_total": 0.011,
           "n_runs": 1
         },
         "measure_detection": {
@@ -1354,14 +2874,14 @@
           "n_runs": 1
         },
         "__total__": {
-          "seconds": 0.006
+          "seconds": 0.011
         }
       },
       "summary_path": null
     },
     "postulaciones": {
-      "run_id": "20261030_215446_llama3.2_errors",
-      "input": "/tmp/pipeline_puml_viql8lfp",
+      "run_id": "20261129_172254_llama3.2_errors",
+      "input": "/tmp/pipeline_puml_b0zaf3_n",
       "puml": "modelo.puml",
       "db_type": "sqlite",
       "per_error_type": {
@@ -1406,10 +2926,58 @@
           "FN": 0,
           "FP": 0,
           "skipped": 0
+        },
+        "add_table": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "wrong_fk_target": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "bad_composite_pk": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_column+change_type": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_fk+add_column": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
+        },
+        "drop_pk+nullability_flip": {
+          "TP": 1,
+          "FN": 0,
+          "FP": 0,
+          "skipped": 0
         }
       },
       "aggregate": {
-        "TP": 6,
+        "TP": 14,
         "FN": 0,
         "FP": 0,
         "precision": 1.0,
@@ -1658,12 +3226,334 @@
               "matched_fks": 27
             }
           }
+        },
+        {
+          "error_type": "add_table",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [
+              "injected_table"
+            ],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 23,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 119,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 22,
+              "expected_fks": 27,
+              "matched_fks": 27
+            }
+          }
+        },
+        {
+          "error_type": "add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "carrers": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 120,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 22,
+              "expected_fks": 27,
+              "matched_fks": 27
+            }
+          }
+        },
+        {
+          "error_type": "wrong_fk_target",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "users",
+                "diffs": [
+                  {
+                    "missing": [
+                      "profile_id",
+                      "profiles",
+                      "id"
+                    ]
+                  },
+                  {
+                    "extra": [
+                      "profile_id",
+                      "carrers",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 119,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 22,
+              "expected_fks": 27,
+              "matched_fks": 26
+            }
+          }
+        },
+        {
+          "error_type": "bad_composite_pk",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "carrers",
+                "expected": [
+                  "id"
+                ],
+                "generated": [
+                  "id",
+                  "name"
+                ]
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 119,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 21,
+              "expected_fks": 27,
+              "matched_fks": 27
+            }
+          }
+        },
+        {
+          "error_type": "nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "carrers": [
+                {
+                  "column": "name",
+                  "expected": true,
+                  "generated": false
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 119,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 22,
+              "expected_fks": 27,
+              "matched_fks": 27
+            }
+          }
+        },
+        {
+          "error_type": "drop_column+change_type",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {
+              "carrers": [
+                "name"
+              ]
+            },
+            "extra_columns": {},
+            "type_mismatches": {
+              "carrers": [
+                {
+                  "column": "id",
+                  "expected": "int",
+                  "generated": "blob"
+                }
+              ]
+            },
+            "pk_mismatches": [],
+            "fk_mismatches": [],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 118,
+              "matched_columns": 118,
+              "expected_types": 118,
+              "matched_types": 117,
+              "expected_pks": 22,
+              "matched_pks": 22,
+              "expected_fks": 27,
+              "matched_fks": 27
+            }
+          }
+        },
+        {
+          "error_type": "drop_fk+add_column",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {
+              "carrers": [
+                "injected_col"
+              ]
+            },
+            "type_mismatches": {},
+            "pk_mismatches": [],
+            "fk_mismatches": [
+              {
+                "table": "users",
+                "diffs": [
+                  {
+                    "missing": [
+                      "profile_id",
+                      "profiles",
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "nullability_mismatches": {},
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 120,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 22,
+              "expected_fks": 27,
+              "matched_fks": 26
+            }
+          }
+        },
+        {
+          "error_type": "drop_pk+nullability_flip",
+          "detected": true,
+          "report_dict": {
+            "is_valid": false,
+            "missing_tables": [],
+            "extra_tables": [],
+            "missing_columns": {},
+            "extra_columns": {},
+            "type_mismatches": {},
+            "pk_mismatches": [
+              {
+                "table": "carrers",
+                "expected": [
+                  "id"
+                ],
+                "generated": []
+              }
+            ],
+            "fk_mismatches": [],
+            "nullability_mismatches": {
+              "carrers": [
+                {
+                  "column": "id",
+                  "expected": false,
+                  "generated": true
+                }
+              ]
+            },
+            "stats": {
+              "expected_tables": 22,
+              "generated_tables": 22,
+              "matched_tables": 22,
+              "expected_columns": 119,
+              "generated_columns": 119,
+              "matched_columns": 119,
+              "expected_types": 119,
+              "matched_types": 119,
+              "expected_pks": 22,
+              "matched_pks": 21,
+              "expected_fks": 27,
+              "matched_fks": 27
+            }
+          }
         }
       ],
       "timings": {
         "inject_and_validate": {
-          "seconds_mean": 0.01,
-          "seconds_total": 0.01,
+          "seconds_mean": 0.02,
+          "seconds_total": 0.02,
           "n_runs": 1
         },
         "measure_detection": {
@@ -1672,7 +3562,7 @@
           "n_runs": 1
         },
         "__total__": {
-          "seconds": 0.01
+          "seconds": 0.02
         }
       },
       "summary_path": null

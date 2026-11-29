@@ -354,6 +354,11 @@ DETECTION_RULES = {
     "drop_pk":      lambda r: bool(r.pk_mismatches),
     "drop_fk":      lambda r: bool(r.fk_mismatches),
     "rename_table": lambda r: bool(r.missing_tables) and bool(r.extra_tables),
+    "add_table":        lambda r: bool(r.extra_tables),
+    "add_column":       lambda r: bool(r.extra_columns),
+    "wrong_fk_target":  lambda r: bool(r.fk_mismatches),
+    "bad_composite_pk": lambda r: bool(r.pk_mismatches),
+    "nullability_flip": lambda r: bool(r.nullability_mismatches),
 }
 
 
@@ -379,7 +384,7 @@ def inject_and_validate(ctx, config):
 
     for etype in config.error_types:
         before = copy.deepcopy(expected)
-        mutated = inject_errors(expected, [etype])
+        mutated = inject_errors(expected, etype.split("+"))
 
         if mutated == before:
             samples.append({

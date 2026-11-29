@@ -1,0 +1,33 @@
+% deterministic_baseline.tex %
+\begin{table}
+\begin{adjustwidth}{-\extralength}{0cm}
+\centering
+\caption{Deterministic PUML-to-SQL baseline: structural validation of canonical DDL generated without an LLM.}
+\label{tab:det_baseline}
+
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+
+\begin{tabular}{llccccc}
+\toprule
+Schema & Engine & Tables & Valid & Composite TA & Full schema \\
+\midrule
+\texttt{basico.puml} & mysql & 6 & yes & 1.000 & 1.000 \\
+\texttt{basico.puml} & postgres & 6 & yes & 1.000 & 1.000 \\
+\texttt{basico.puml} & sqlite & 6 & yes & 1.000 & 1.000 \\
+\texttt{biblio.puml} & mysql & 10 & yes & 1.000 & 1.000 \\
+\texttt{biblio.puml} & postgres & 10 & yes & 1.000 & 1.000 \\
+\texttt{biblio.puml} & sqlite & 10 & yes & 1.000 & 1.000 \\
+\texttt{northwind.puml} & mysql & 8 & yes & 1.000 & 1.000 \\
+\texttt{northwind.puml} & postgres & 8 & yes & 1.000 & 1.000 \\
+\texttt{northwind.puml} & sqlite & 8 & yes & 1.000 & 1.000 \\
+\texttt{innova.puml} & mysql & 19 & yes & 1.000 & 1.000 \\
+\texttt{innova.puml} & postgres & 19 & yes & 1.000 & 1.000 \\
+\texttt{innova.puml} & sqlite & 19 & yes & 1.000 & 1.000 \\
+\texttt{postulaciones.puml} & mysql & 22 & yes & 1.000 & 1.000 \\
+\texttt{postulaciones.puml} & postgres & 22 & yes & 1.000 & 1.000 \\
+\texttt{postulaciones.puml} & sqlite & 22 & yes & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{adjustwidth}
+\end{table}
