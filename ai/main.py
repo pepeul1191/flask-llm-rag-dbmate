@@ -352,21 +352,37 @@ def execute(folder_path: str, db_type: str, mode: str = "rag_validation"):
     print("-" * 80)
     resp.append(table.__dict__)
 
+  # 5.5 Revalidación final sobre el artefacto exacto que será ejecutado
+  final_sql = "\n\n".join(
+      f"-- migrate:up\n{t.up}\n\n-- migrate:down\n{t.down}"
+      for t in tables_dict.values()
+  )
+  report, metrics = _validate_structure(
+      puml_file, final_sql, db_type, verbose=False
+  )
+
   # 6. Validación estructural final para el reporte
   #    - rag_validation: ya viene del bucle -> no repetir
   #    - llm_only / rag: validar ahora
   if report is None:
-    report, metrics = _timed(
-      "structural_validation",
-      _validate_structure, puml_file, complete_migrations, db_type
-    )
+      report, metrics = _timed(
+          "structural_validation",
+          _validate_structure, puml_file, complete_migrations, db_type
+      )
 
   if report is None:
-    print("⚠️ No se pudo completar la validación estructural.")
+      print("⚠️ No se pudo completar la validación estructural.")
   elif report.is_valid:
-    print("✅ Validación estructural: SIN ERRORES detectados.")
+      print("✅ Validación estructural: SIN ERRORES detectados.")
   else:
-    print("⚠️ Validación estructural: se detectaron diferencias.")
+      print("⚠️ Validación estructural: se detectaron diferencias.")
+
+  # 6.5 Compuerta obligatoria de validación antes de ejecutar DBMate
+  if report is None or not report.is_valid:
+      logger.warning("Ejecución bloqueada: discrepancias estructurales sin resolver.")
+      return {"success": False,
+              "message": "Execution blocked by validation gate",
+              "report": report.summary() if report else None}, False
 
   # 7. Guardar archivos
   puml_basename = os.getenv("AI_PUML_BASENAME") or \
