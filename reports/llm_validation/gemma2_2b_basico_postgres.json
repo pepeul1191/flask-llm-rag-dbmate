@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "gemma2:2b",
+  "schema": "basico",
+  "db": "postgres",
+  "iters_lv": 1,
+  "ta_lv": 0.8,
+  "fk_lv": 0.0,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.7941,
+    0.8,
+    0.7941
+  ],
+  "ta_llm": 0.3333,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

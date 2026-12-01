@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "qwen2.5:3b",
+  "schema": "biblio",
+  "db": "sqlite",
+  "iters_lv": 1,
+  "ta_lv": 0.9522,
+  "fk_lv": 1.0,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.9778,
+    0.9522,
+    0.9556
+  ],
+  "ta_llm": 0.9,
+  "fk_llm": 0.8889,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

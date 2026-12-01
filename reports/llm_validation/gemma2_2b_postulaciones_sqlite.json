@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "gemma2:2b",
+  "schema": "postulaciones",
+  "db": "sqlite",
+  "iters_lv": 1,
+  "ta_lv": 0.9318,
+  "fk_lv": 0.7778,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.7966,
+    0.9318,
+    0.7729
+  ],
+  "ta_llm": 0.4091,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

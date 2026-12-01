@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "deepseek-r1:1.5b-qwen-distill-q8_0",
+  "schema": "basico",
+  "db": "postgres",
+  "iters_lv": 2,
+  "ta_lv": 0.684,
+  "fk_lv": 0.7143,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.7882,
+    0.0,
+    0.684
+  ],
+  "ta_llm": 0.3333,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

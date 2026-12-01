@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "llama3.2",
+  "schema": "innova",
+  "db": "mysql",
+  "iters_lv": 0,
+  "ta_lv": 0.7711,
+  "fk_lv": 1.0,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.7711,
+    0.7606,
+    0.8406
+  ],
+  "ta_llm": 0.2105,
+  "fk_llm": 0.625,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

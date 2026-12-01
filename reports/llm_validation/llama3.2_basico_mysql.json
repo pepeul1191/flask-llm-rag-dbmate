@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "llm": "llama3.2",
+  "schema": "basico",
+  "db": "mysql",
+  "iters_lv": 0,
+  "ta_lv": 1.0,
+  "fk_lv": 1.0,
+  "full_lv": 1.0,
+  "iters_ta": [
+    1.0
+  ],
+  "ta_llm": 1.0,
+  "fk_llm": 1.0,
+  "full_llm": 1.0,
+  "status_llm": "ok"
+}

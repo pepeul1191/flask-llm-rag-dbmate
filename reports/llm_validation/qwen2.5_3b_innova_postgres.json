@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "qwen2.5:3b",
+  "schema": "innova",
+  "db": "postgres",
+  "iters_lv": 2,
+  "ta_lv": 0.9029,
+  "fk_lv": 1.0,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.6285,
+    0.81,
+    0.9029
+  ],
+  "ta_llm": 0.2632,
+  "fk_llm": 0.5,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

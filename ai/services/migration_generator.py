@@ -1,4 +1,6 @@
+# ================================================================
 # ai/services/migration_generator.py
+# ================================================================
 import os
 import re
 import json
@@ -177,10 +179,15 @@ def generate_sql_migrations_with_rag(chain, db_type: str, puml_file: str,
 # --------------------------------------------------------------------------- #
 # Generación directa, sin RAG (🔧 FIX 2: también pasa relaciones)
 # --------------------------------------------------------------------------- #
-def generate_sql_migrations_direct(chain, db_type: str, puml_file: str) -> str:
+def generate_sql_migrations_direct(chain, db_type: str, puml_file: str,
+                                   extra_instructions: str = "") -> str:
     """
     Igual que generate_sql_migrations_with_rag pero sin retriever.
     Se usa en el modo llm_only para la comparación pedida por el Reviewer 1.
+
+    Args:
+      extra_instructions: feedback de errores de la iteración anterior
+        (usado por el modo llm_validation: bucle de corrección sin RAG).
     """
     with open(puml_file, 'r', encoding='utf-8') as f:
         puml_content = f.read()
@@ -193,6 +200,7 @@ def generate_sql_migrations_direct(chain, db_type: str, puml_file: str) -> str:
         db_type=db_type,
         entities_summary=entities_summary,
         relationships_summary=relationships_summary,
+        extra_instructions=extra_instructions,
     )
 
     logger.info("Generating SQL migrations (direct, no RAG)...")
@@ -398,3 +406,5 @@ def save_migration_files(tables_dict, puml_basename, db_type, complete_migration
         with open(filename, 'w', encoding='utf-8') as f:
             f.write(table.complete_block)
         print(f"✓ Migración {key} ({table.table_name}) guardada en: {filename}")
+
+# ================================================================

@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "llama3.2",
+  "schema": "postulaciones",
+  "db": "sqlite",
+  "iters_lv": 0,
+  "ta_lv": 1.0,
+  "fk_lv": 1.0,
+  "full_lv": 1.0,
+  "iters_ta": [
+    1.0,
+    0.9983,
+    0.9983
+  ],
+  "ta_llm": 0.5455,
+  "fk_llm": 1.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

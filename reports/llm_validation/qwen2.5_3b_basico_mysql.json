@@ -1,0 +1,17 @@
+{
+  "v": 1,
+  "llm": "qwen2.5:3b",
+  "schema": "basico",
+  "db": "mysql",
+  "iters_lv": 0,
+  "ta_lv": 1.0,
+  "fk_lv": 1.0,
+  "full_lv": 1.0,
+  "iters_ta": [
+    1.0
+  ],
+  "ta_llm": 0.6667,
+  "fk_llm": 0.7143,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

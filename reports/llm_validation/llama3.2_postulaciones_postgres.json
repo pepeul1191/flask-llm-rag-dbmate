@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "llama3.2",
+  "schema": "postulaciones",
+  "db": "postgres",
+  "iters_lv": 0,
+  "ta_lv": 0.9863,
+  "fk_lv": 1.0,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.9863,
+    0.9846,
+    0.9431
+  ],
+  "ta_llm": 0.4091,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

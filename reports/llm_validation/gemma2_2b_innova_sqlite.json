@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "gemma2:2b",
+  "schema": "innova",
+  "db": "sqlite",
+  "iters_lv": 2,
+  "ta_lv": 0.8191,
+  "fk_lv": 0.625,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.7173,
+    0.7016,
+    0.8191
+  ],
+  "ta_llm": 0.0,
+  "fk_llm": 0.25,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

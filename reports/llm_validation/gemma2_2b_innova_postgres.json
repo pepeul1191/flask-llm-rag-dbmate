@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "gemma2:2b",
+  "schema": "innova",
+  "db": "postgres",
+  "iters_lv": 2,
+  "ta_lv": 0.772,
+  "fk_lv": 0.625,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.6214,
+    0.8012,
+    0.772
+  ],
+  "ta_llm": 0.0,
+  "fk_llm": 0.2,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

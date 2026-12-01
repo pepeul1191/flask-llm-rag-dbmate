@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "qwen2.5:3b",
+  "schema": "postulaciones",
+  "db": "mysql",
+  "iters_lv": 2,
+  "ta_lv": 0.9926,
+  "fk_lv": 0.963,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.7983,
+    0.9274,
+    0.9926
+  ],
+  "ta_llm": 0.4091,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

@@ -1,0 +1,15 @@
+{
+  "v": 1,
+  "llm": "deepseek-r1:1.5b-qwen-distill-q8_0",
+  "schema": "postulaciones",
+  "db": "postgres",
+  "iters_lv": 0,
+  "ta_lv": null,
+  "fk_lv": null,
+  "full_lv": null,
+  "iters_ta": [],
+  "ta_llm": 0.0,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

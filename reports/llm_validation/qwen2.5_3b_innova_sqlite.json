@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "llm": "qwen2.5:3b",
+  "schema": "innova",
+  "db": "sqlite",
+  "iters_lv": 1,
+  "ta_lv": 0.9051,
+  "fk_lv": 0.8,
+  "full_lv": 0.0,
+  "iters_ta": [
+    0.6255,
+    0.9051,
+    0.0
+  ],
+  "ta_llm": 0.0526,
+  "fk_llm": 0.8,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}

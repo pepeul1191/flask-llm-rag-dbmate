@@ -1,0 +1,18 @@
+{
+  "v": 1,
+  "llm": "gemma2:2b",
+  "schema": "biblio",
+  "db": "sqlite",
+  "iters_lv": 1,
+  "ta_lv": 1.0,
+  "fk_lv": 1.0,
+  "full_lv": 1.0,
+  "iters_ta": [
+    0.9778,
+    1.0
+  ],
+  "ta_llm": 0.4,
+  "fk_llm": 0.0,
+  "full_llm": 0.0,
+  "status_llm": "ok"
+}
