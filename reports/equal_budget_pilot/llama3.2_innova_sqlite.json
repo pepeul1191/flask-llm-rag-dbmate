@@ -1,0 +1,26 @@
+{
+  "llm": "llama3.2",
+  "schema": "innova",
+  "db": "sqlite",
+  "n": 4,
+  "ta_rag": 0.1053,
+  "ta_rv": 0.3158,
+  "candidates_ta": [
+    0.9136,
+    0.8818,
+    0.7294,
+    0.8806
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 1,
+  "idx_best": 0,
+  "ta_random": 0.8818,
+  "ta_bestof": 0.9136,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

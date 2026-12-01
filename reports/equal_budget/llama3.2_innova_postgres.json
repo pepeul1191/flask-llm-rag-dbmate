@@ -1,0 +1,28 @@
+{
+  "v": 2,
+  "llm": "llama3.2",
+  "schema": "innova",
+  "db": "postgres",
+  "n": 3,
+  "iters_rv": 2,
+  "ta_rag": 0.8843,
+  "full_rag": 0.0,
+  "ta_rv": 0.9292,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.8843,
+    0.8729,
+    0.8566
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 1,
+  "idx_best": 0,
+  "ta_random": 0.8729,
+  "ta_bestof": 0.8843,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

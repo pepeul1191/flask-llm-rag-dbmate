@@ -1,0 +1,26 @@
+{
+  "v": 2,
+  "llm": "gemma2:2b",
+  "schema": "innova",
+  "db": "sqlite",
+  "n": 2,
+  "iters_rv": 1,
+  "ta_rag": 0.7376,
+  "full_rag": 0.0,
+  "ta_rv": 0.9123,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.7376,
+    0.7318
+  ],
+  "candidates_full": [
+    0.0,
+    0.0
+  ],
+  "idx_random": 0,
+  "idx_best": 0,
+  "ta_random": 0.7376,
+  "ta_bestof": 0.7376,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

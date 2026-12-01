@@ -1,0 +1,28 @@
+{
+  "v": 2,
+  "llm": "deepseek-r1:1.5b-qwen-distill-q8_0",
+  "schema": "biblio",
+  "db": "mysql",
+  "n": 3,
+  "iters_rv": 2,
+  "ta_rag": 0.7556,
+  "full_rag": 0.0,
+  "ta_rv": 0.5967,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.7556,
+    0.9315,
+    0.8311
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 1,
+  "idx_best": 1,
+  "ta_random": 0.9315,
+  "ta_bestof": 0.9315,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

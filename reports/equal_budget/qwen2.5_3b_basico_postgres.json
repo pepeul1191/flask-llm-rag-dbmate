@@ -1,0 +1,26 @@
+{
+  "v": 2,
+  "llm": "qwen2.5:3b",
+  "schema": "basico",
+  "db": "postgres",
+  "n": 2,
+  "iters_rv": 1,
+  "ta_rag": 0.9429,
+  "full_rag": 0.0,
+  "ta_rv": 1.0,
+  "full_rv": 1.0,
+  "candidates_ta": [
+    0.9429,
+    1.0
+  ],
+  "candidates_full": [
+    0.0,
+    1.0
+  ],
+  "idx_random": 0,
+  "idx_best": 1,
+  "ta_random": 0.9429,
+  "ta_bestof": 1.0,
+  "full_random": 0.0,
+  "full_bestof": 1.0
+}

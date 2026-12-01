@@ -1,0 +1,26 @@
+{
+  "llm": "qwen2.5:3b",
+  "schema": "innova",
+  "db": "mysql",
+  "n": 4,
+  "ta_rag": 0.2105,
+  "ta_rv": 0.3158,
+  "candidates_ta": [
+    0.8421,
+    0.8421,
+    0.8421,
+    0.8409
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 3,
+  "idx_best": 3,
+  "ta_random": 0.8409,
+  "ta_bestof": 0.8409,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

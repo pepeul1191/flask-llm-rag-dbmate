@@ -1,0 +1,22 @@
+{
+  "llm": "qwen2.5:3b",
+  "schema": "basico",
+  "db": "sqlite",
+  "n": 2,
+  "ta_rag": 0.6667,
+  "ta_rv": 1.0,
+  "candidates_ta": [
+    0.9429,
+    0.9429
+  ],
+  "candidates_full": [
+    0.0,
+    0.0
+  ],
+  "idx_random": 0,
+  "idx_best": 0,
+  "ta_random": 0.9429,
+  "ta_bestof": 0.9429,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

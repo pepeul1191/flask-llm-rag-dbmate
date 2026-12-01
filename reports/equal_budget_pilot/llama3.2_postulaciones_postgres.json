@@ -1,0 +1,20 @@
+{
+  "llm": "llama3.2",
+  "schema": "postulaciones",
+  "db": "postgres",
+  "n": 1,
+  "ta_rag": 0.8182,
+  "ta_rv": 0.8636,
+  "candidates_ta": [
+    0.9466
+  ],
+  "candidates_full": [
+    0.0
+  ],
+  "idx_random": 0,
+  "idx_best": 0,
+  "ta_random": 0.9466,
+  "ta_bestof": 0.9466,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

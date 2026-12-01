@@ -1,0 +1,28 @@
+{
+  "v": 2,
+  "llm": "qwen2.5:3b",
+  "schema": "innova",
+  "db": "postgres",
+  "n": 3,
+  "iters_rv": 2,
+  "ta_rag": 0.8211,
+  "full_rag": 0.0,
+  "ta_rv": 0.8999,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.8211,
+    0.9173,
+    0.9173
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 2,
+  "idx_best": 1,
+  "ta_random": 0.9173,
+  "ta_bestof": 0.9173,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

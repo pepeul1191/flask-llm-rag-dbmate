@@ -1,0 +1,26 @@
+{
+  "v": 2,
+  "llm": "gemma2:2b",
+  "schema": "innova",
+  "db": "postgres",
+  "n": 2,
+  "iters_rv": 1,
+  "ta_rag": 0.6742,
+  "full_rag": 0.0,
+  "ta_rv": 0.8508,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.6742,
+    0.6639
+  ],
+  "candidates_full": [
+    0.0,
+    0.0
+  ],
+  "idx_random": 0,
+  "idx_best": 0,
+  "ta_random": 0.6742,
+  "ta_bestof": 0.6742,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

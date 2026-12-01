@@ -1,0 +1,26 @@
+{
+  "v": 2,
+  "llm": "gemma2:2b",
+  "schema": "postulaciones",
+  "db": "postgres",
+  "n": 2,
+  "iters_rv": 1,
+  "ta_rag": 0.7746,
+  "full_rag": 0.0,
+  "ta_rv": 0.8332,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.7746,
+    0.7753
+  ],
+  "candidates_full": [
+    0.0,
+    0.0
+  ],
+  "idx_random": 1,
+  "idx_best": 1,
+  "ta_random": 0.7753,
+  "ta_bestof": 0.7753,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

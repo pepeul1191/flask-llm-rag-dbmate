@@ -1,0 +1,26 @@
+{
+  "v": 2,
+  "llm": "deepseek-r1:1.5b-qwen-distill-q8_0",
+  "schema": "northwind",
+  "db": "sqlite",
+  "n": 2,
+  "iters_rv": 1,
+  "ta_rag": 0.2,
+  "full_rag": 0.0,
+  "ta_rv": 0.7974,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.2,
+    0.7974
+  ],
+  "candidates_full": [
+    0.0,
+    0.0
+  ],
+  "idx_random": 0,
+  "idx_best": 1,
+  "ta_random": 0.2,
+  "ta_bestof": 0.7974,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

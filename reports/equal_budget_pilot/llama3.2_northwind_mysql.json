@@ -1,0 +1,22 @@
+{
+  "llm": "llama3.2",
+  "schema": "northwind",
+  "db": "mysql",
+  "n": 2,
+  "ta_rag": 0.875,
+  "ta_rv": 1.0,
+  "candidates_ta": [
+    1.0,
+    1.0
+  ],
+  "candidates_full": [
+    1.0,
+    1.0
+  ],
+  "idx_random": 1,
+  "idx_best": 0,
+  "ta_random": 1.0,
+  "ta_bestof": 1.0,
+  "full_random": 1.0,
+  "full_bestof": 1.0
+}

@@ -1,0 +1,26 @@
+{
+  "llm": "llama3.2",
+  "schema": "postulaciones",
+  "db": "sqlite",
+  "n": 4,
+  "ta_rag": 0.7727,
+  "ta_rv": 0.7727,
+  "candidates_ta": [
+    0.9393,
+    0.9473,
+    0.9473,
+    0.9501
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 2,
+  "idx_best": 1,
+  "ta_random": 0.9473,
+  "ta_bestof": 0.9473,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

@@ -1,0 +1,26 @@
+{
+  "llm": "qwen2.5:3b",
+  "schema": "postulaciones",
+  "db": "mysql",
+  "n": 4,
+  "ta_rag": 0.4091,
+  "ta_rv": 0.2273,
+  "candidates_ta": [
+    0.7891,
+    0.7891,
+    0.7891,
+    0.7891
+  ],
+  "candidates_full": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "idx_random": 2,
+  "idx_best": 0,
+  "ta_random": 0.7891,
+  "ta_bestof": 0.7891,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}

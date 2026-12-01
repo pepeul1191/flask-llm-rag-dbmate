@@ -1,0 +1,26 @@
+{
+  "v": 2,
+  "llm": "qwen2.5:3b",
+  "schema": "northwind",
+  "db": "sqlite",
+  "n": 2,
+  "iters_rv": 1,
+  "ta_rag": 0.8,
+  "full_rag": 0.0,
+  "ta_rv": 0.975,
+  "full_rv": 0.0,
+  "candidates_ta": [
+    0.8,
+    0.8
+  ],
+  "candidates_full": [
+    0.0,
+    0.0
+  ],
+  "idx_random": 1,
+  "idx_best": 0,
+  "ta_random": 0.8,
+  "ta_bestof": 0.8,
+  "full_random": 0.0,
+  "full_bestof": 0.0
+}
