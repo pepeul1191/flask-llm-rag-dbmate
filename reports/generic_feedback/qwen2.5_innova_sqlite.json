@@ -1,0 +1,28 @@
+{
+  "llm": "qwen2.5:3b",
+  "schema": "innova",
+  "db": "sqlite",
+  "budget": 2,
+  "metrics": {
+    "table_accuracy": 0.4737,
+    "column_accuracy": 0.9783,
+    "data_type_accuracy": 1.0,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 1.0,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.8829,
+    "recall": 0.9899,
+    "f1": 0.9333,
+    "counts": {
+      "expected_tables": 19,
+      "generated_tables": 9,
+      "missing_tables": 10,
+      "extra_tables": 0,
+      "missing_columns": 1,
+      "extra_columns": 8,
+      "type_mismatches": 0,
+      "pk_mismatches": 0,
+      "fk_mismatches": 5
+    }
+  }
+}

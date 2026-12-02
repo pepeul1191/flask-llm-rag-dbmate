@@ -1,0 +1,52 @@
+{
+  "schema": "basico",
+  "db": "sqlite",
+  "ts": "2026-12-01T19:59:54.236161",
+  "puml": "schemas/basico.puml",
+  "expected_tables": [
+    "users",
+    "systems",
+    "roles",
+    "permissions",
+    "systems_users",
+    "systems_users_permissions"
+  ],
+  "expected_fks": 9,
+  "order": [
+    "users",
+    "systems",
+    "roles",
+    "systems_users",
+    "permissions",
+    "systems_users_permissions"
+  ],
+  "url": "sqlite:///home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/exec_runs/exec_basico.db",
+  "files": [
+    "20261202000001_users.sql",
+    "20261202000002_systems.sql",
+    "20261202000003_roles.sql",
+    "20261202000004_systems_users.sql",
+    "20261202000005_permissions.sql",
+    "20261202000006_systems_users_permissions.sql"
+  ],
+  "up_rc": 0,
+  "up_log_tail": "co.db\nApplying: 20261202000001_users.sql\nApplied: 20261202000001_users.sql in 8.437598ms\nApplying: 20261202000002_systems.sql\nApplied: 20261202000002_systems.sql in 8.384671ms\nApplying: 20261202000003_roles.sql\nApplied: 20261202000003_roles.sql in 8.315585ms\nApplying: 20261202000004_systems_users.sql\nApplied: 20261202000004_systems_users.sql in 9.733594ms\nApplying: 20261202000005_permissions.sql\nApplied: 20261202000005_permissions.sql in 8.451133ms\nApplying: 20261202000006_systems_users_permissions.sql\nApplied: 20261202000006_systems_users_permissions.sql in 8.400853ms\nWriting: ./db/schema.sql",
+  "created_tables": [
+    "permissions",
+    "roles",
+    "systems",
+    "systems_users",
+    "systems_users_permissions",
+    "users"
+  ],
+  "created_fks": 9,
+  "tables_ok": true,
+  "missing": [],
+  "extra": [],
+  "down_steps": 6,
+  "down_ok": true,
+  "residual_tables": [],
+  "rollback_ok": true,
+  "ok": true,
+  "seconds": 0.4
+}

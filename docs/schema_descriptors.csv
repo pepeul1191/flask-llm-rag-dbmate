@@ -1,0 +1,6 @@
+schema,tables,columns,fk_edges,fk_constraints,fk_density,composite_pk_tables,junction_tables,self_refs,inheritance_relations,inheritance_depth,fk_chain_depth,max_fks_per_table
+basico,6,34,9,7,1.17,0,0,0,0,0,4,3
+biblio,10,51,9,9,0.9,0,0,0,0,0,3,2
+northwind,8,76,8,8,1.0,0,0,1,0,0,3,3
+innova,19,78,10,10,0.53,0,0,0,0,0,3,2
+postulaciones,22,119,27,27,1.23,0,0,0,0,0,6,5

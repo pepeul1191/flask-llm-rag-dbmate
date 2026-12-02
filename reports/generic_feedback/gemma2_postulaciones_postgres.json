@@ -1,0 +1,28 @@
+{
+  "llm": "gemma2:2b",
+  "schema": "postulaciones",
+  "db": "postgres",
+  "budget": 2,
+  "metrics": {
+    "table_accuracy": 0.9545,
+    "column_accuracy": 0.8839,
+    "data_type_accuracy": 0.9899,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 0.5769,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.986,
+    "recall": 0.8945,
+    "f1": 0.938,
+    "counts": {
+      "expected_tables": 22,
+      "generated_tables": 21,
+      "missing_tables": 1,
+      "extra_tables": 0,
+      "missing_columns": 13,
+      "extra_columns": 3,
+      "type_mismatches": 1,
+      "pk_mismatches": 0,
+      "fk_mismatches": 11
+    }
+  }
+}

@@ -101,6 +101,7 @@ def _normalize_sql_type(raw: str) -> str:
     'time': 'time',
     'uuid': 'uuid',
     'blob': 'blob',
+    'bytea': 'blob',
     'binary': 'blob',           # 🔧 NUEVO
     'varbinary': 'blob',        # 🔧 NUEVO
   }

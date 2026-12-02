@@ -1,0 +1,52 @@
+{
+  "schema": "basico",
+  "db": "postgres",
+  "ts": "2026-12-01T19:59:56.592236",
+  "puml": "schemas/basico.puml",
+  "expected_tables": [
+    "users",
+    "systems",
+    "roles",
+    "permissions",
+    "systems_users",
+    "systems_users_permissions"
+  ],
+  "expected_fks": 9,
+  "order": [
+    "users",
+    "systems",
+    "roles",
+    "systems_users",
+    "permissions",
+    "systems_users_permissions"
+  ],
+  "url": "postgres://***@127.0.0.1:5432/exec_basico?sslmode=disable",
+  "files": [
+    "20261202000001_users.sql",
+    "20261202000002_systems.sql",
+    "20261202000003_roles.sql",
+    "20261202000004_systems_users.sql",
+    "20261202000005_permissions.sql",
+    "20261202000006_systems_users_permissions.sql"
+  ],
+  "up_rc": 0,
+  "up_log_tail": "Applying: 20261202000001_users.sql\nApplied: 20261202000001_users.sql in 15.000573ms\nApplying: 20261202000002_systems.sql\nApplied: 20261202000002_systems.sql in 15.208088ms\nApplying: 20261202000003_roles.sql\nApplied: 20261202000003_roles.sql in 9.989206ms\nApplying: 20261202000004_systems_users.sql\nApplied: 20261202000004_systems_users.sql in 9.194412ms\nApplying: 20261202000005_permissions.sql\nApplied: 20261202000005_permissions.sql in 9.551969ms\nApplying: 20261202000006_systems_users_permissions.sql\nApplied: 20261202000006_systems_users_permissions.sql in 10.972481ms\nWriting: ./db/schema.sql",
+  "created_tables": [
+    "permissions",
+    "roles",
+    "systems",
+    "systems_users",
+    "systems_users_permissions",
+    "users"
+  ],
+  "created_fks": 9,
+  "tables_ok": true,
+  "missing": [],
+  "extra": [],
+  "down_steps": 6,
+  "down_ok": true,
+  "residual_tables": [],
+  "rollback_ok": true,
+  "ok": true,
+  "seconds": 1.4
+}

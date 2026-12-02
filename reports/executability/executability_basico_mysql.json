@@ -1,0 +1,52 @@
+{
+  "schema": "basico",
+  "db": "mysql",
+  "ts": "2026-12-01T19:59:54.659563",
+  "puml": "schemas/basico.puml",
+  "expected_tables": [
+    "users",
+    "systems",
+    "roles",
+    "permissions",
+    "systems_users",
+    "systems_users_permissions"
+  ],
+  "expected_fks": 9,
+  "order": [
+    "users",
+    "systems",
+    "roles",
+    "systems_users",
+    "permissions",
+    "systems_users_permissions"
+  ],
+  "url": "mysql://***@127.0.0.1:3306/exec_basico",
+  "files": [
+    "20261202000001_users.sql",
+    "20261202000002_systems.sql",
+    "20261202000003_roles.sql",
+    "20261202000004_systems_users.sql",
+    "20261202000005_permissions.sql",
+    "20261202000006_systems_users_permissions.sql"
+  ],
+  "up_rc": 0,
+  "up_log_tail": "pplying: 20261202000001_users.sql\nApplied: 20261202000001_users.sql in 82.325338ms\nApplying: 20261202000002_systems.sql\nApplied: 20261202000002_systems.sql in 72.58505ms\nApplying: 20261202000003_roles.sql\nApplied: 20261202000003_roles.sql in 87.824664ms\nApplying: 20261202000004_systems_users.sql\nApplied: 20261202000004_systems_users.sql in 106.206721ms\nApplying: 20261202000005_permissions.sql\nApplied: 20261202000005_permissions.sql in 87.512958ms\nApplying: 20261202000006_systems_users_permissions.sql\nApplied: 20261202000006_systems_users_permissions.sql in 185.306188ms\nWriting: ./db/schema.sql",
+  "created_tables": [
+    "permissions",
+    "roles",
+    "systems",
+    "systems_users",
+    "systems_users_permissions",
+    "users"
+  ],
+  "created_fks": 9,
+  "tables_ok": true,
+  "missing": [],
+  "extra": [],
+  "down_steps": 6,
+  "down_ok": true,
+  "residual_tables": [],
+  "rollback_ok": true,
+  "ok": true,
+  "seconds": 1.9
+}

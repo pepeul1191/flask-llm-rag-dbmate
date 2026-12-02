@@ -1,0 +1,60 @@
+{
+  "schema": "northwind",
+  "db": "mysql",
+  "ts": "2026-12-01T20:00:13.108488",
+  "puml": "schemas/northwind.puml",
+  "expected_tables": [
+    "customers",
+    "employees",
+    "suppliers",
+    "categories",
+    "products",
+    "shippers",
+    "orders",
+    "order_details"
+  ],
+  "expected_fks": 8,
+  "order": [
+    "customers",
+    "employees",
+    "suppliers",
+    "categories",
+    "shippers",
+    "products",
+    "orders",
+    "order_details"
+  ],
+  "url": "mysql://***@127.0.0.1:3306/exec_northwind",
+  "files": [
+    "20261202000001_customers.sql",
+    "20261202000002_employees.sql",
+    "20261202000003_suppliers.sql",
+    "20261202000004_categories.sql",
+    "20261202000005_shippers.sql",
+    "20261202000006_products.sql",
+    "20261202000007_orders.sql",
+    "20261202000008_order_details.sql"
+  ],
+  "up_rc": 0,
+  "up_log_tail": "s.sql in 147.922422ms\nApplying: 20261202000003_suppliers.sql\nApplied: 20261202000003_suppliers.sql in 125.45293ms\nApplying: 20261202000004_categories.sql\nApplied: 20261202000004_categories.sql in 121.232194ms\nApplying: 20261202000005_shippers.sql\nApplied: 20261202000005_shippers.sql in 124.256236ms\nApplying: 20261202000006_products.sql\nApplied: 20261202000006_products.sql in 118.49871ms\nApplying: 20261202000007_orders.sql\nApplied: 20261202000007_orders.sql in 130.570395ms\nApplying: 20261202000008_order_details.sql\nApplied: 20261202000008_order_details.sql in 96.05874ms\nWriting: ./db/schema.sql",
+  "created_tables": [
+    "categories",
+    "customers",
+    "employees",
+    "order_details",
+    "orders",
+    "products",
+    "shippers",
+    "suppliers"
+  ],
+  "created_fks": 8,
+  "tables_ok": true,
+  "missing": [],
+  "extra": [],
+  "down_steps": 8,
+  "down_ok": true,
+  "residual_tables": [],
+  "rollback_ok": true,
+  "ok": true,
+  "seconds": 2.5
+}

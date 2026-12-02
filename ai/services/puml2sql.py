@@ -27,11 +27,41 @@ SQL_TYPES = {
   # uuid y se requiere ejecucion en MySQL, mapear a CHAR(36) y agregar
   # el alias correspondiente en sql_parser.
   'uuid':     {'mysql': 'UUID',         'postgres': 'UUID',         'sqlite': 'UUID'},
-  # NOTA: analogo para BYTEA en PostgreSQL si algun schema usa blob.
-  'blob':     {'mysql': 'BLOB',         'postgres': 'BLOB',         'sqlite': 'BLOB'},
+  # BYTEA en PostgreSQL (alias 'bytea' -> 'blob' en _normalize_sql_type);
+  # BLOB en MySQL/SQLite, que si lo aceptan en ejecucion.
+  'blob':     {'mysql': 'BLOB',         'postgres': 'BYTEA',        'sqlite': 'BLOB'},
 }
 
 DEFAULT_TYPE = {'mysql': 'VARCHAR(255)', 'postgres': 'VARCHAR(255)', 'sqlite': 'VARCHAR(255)'}
+
+# Palabras reservadas de PostgreSQL (SQL standard, Appendix C) que no
+# pueden usarse como identificador sin entrecomillar. El parser SQL del
+# validador acepta identificadores entrecomillados (los descomilla en
+# _normalize), de modo que el round-trip estructural no se altera.
+_PG_RESERVED = {
+  'all', 'analyse', 'analyze', 'and', 'any', 'array', 'as', 'asc',
+  'asymmetric', 'authorization', 'binary', 'both', 'case', 'cast',
+  'check', 'collate', 'column', 'constraint', 'create', 'cross',
+  'current_catalog', 'current_date', 'current_role', 'current_schema',
+  'current_time', 'current_timestamp', 'current_user', 'default',
+  'deferrable', 'desc', 'distinct', 'do', 'else', 'end', 'except',
+  'false', 'fetch', 'for', 'foreign', 'freeze', 'from', 'full', 'grant',
+  'group', 'having', 'ilike', 'in', 'initially', 'inner', 'intersect',
+  'into', 'is', 'isnull', 'join', 'lateral', 'leading', 'left', 'like',
+  'limit', 'localtime', 'localtimestamp', 'natural', 'not', 'notnull',
+  'null', 'offset', 'on', 'only', 'or', 'order', 'outer', 'overlaps',
+  'placing', 'primary', 'references', 'returning', 'right', 'select',
+  'session_user', 'similar', 'some', 'symmetric', 'table', 'tablesample',
+  'then', 'to', 'trailing', 'true', 'union', 'unique', 'user', 'using',
+  'variadic', 'verbose', 'when', 'where', 'window', 'with',
+}
+
+
+def _ident(name: str, db_type: str) -> str:
+  """Entrecomilla el identificador solo si el dialecto lo exige."""
+  if db_type == 'postgres' and name.lower() in _PG_RESERVED:
+    return f'"{name}"'
+  return name
 
 
 def _topo_sort(schema: SchemaModel) -> list[TableSchema]:
@@ -60,7 +90,7 @@ def _topo_sort(schema: SchemaModel) -> list[TableSchema]:
 
 def _column_sql(col, db_type: str) -> str:
   sql_type = SQL_TYPES.get(col.type, DEFAULT_TYPE)[db_type]
-  parts = [col.name, sql_type]
+  parts = [_ident(col.name, db_type), sql_type]
   if col.is_pk or not col.is_nullable:
     parts.append('NOT NULL')
   return '  ' + ' '.join(parts)
@@ -72,15 +102,19 @@ def generate_ddl(schema: SchemaModel, db_type: str = 'sqlite') -> str:
   stmts = []
   for table in _topo_sort(schema):
     lines = [_column_sql(c, db_type) for c in table.columns.values()]
-    pks = [c.name for c in table.columns.values() if c.is_pk]
+    pks = [_ident(c.name, db_type) for c in table.columns.values() if c.is_pk]
     if pks:
       lines.append(f"  PRIMARY KEY ({', '.join(pks)})")
     for fk in table.foreign_keys:
       lines.append(
-        f"  FOREIGN KEY ({fk.column}) "
-        f"REFERENCES {fk.ref_table} ({fk.ref_column})"
+        f"  FOREIGN KEY ({_ident(fk.column, db_type)}) "
+        f"REFERENCES {_ident(fk.ref_table, db_type)} "
+        f"({_ident(fk.ref_column, db_type)})"
       )
-    stmts.append(f"CREATE TABLE {table.name} (\n" + ',\n'.join(lines) + "\n);")
+    stmts.append(
+      f"CREATE TABLE {_ident(table.name, db_type)} (\n"
+      + ',\n'.join(lines) + "\n);"
+    )
   return '\n\n'.join(stmts) + '\n'
 
 
@@ -90,7 +124,8 @@ def generate_migration(puml_file: str, db_type: str = 'sqlite') -> tuple[str, Sc
   schema = parse_puml_schema(puml_file)
   up = generate_ddl(schema, db_type)
   drops = '\n'.join(
-    f"DROP TABLE IF EXISTS {t.name};" for t in reversed(_topo_sort(schema))
+    f"DROP TABLE IF EXISTS {_ident(t.name, db_type)};"
+    for t in reversed(_topo_sort(schema))
   )
   block = f"-- migrate:up\n\n{up}\n-- migrate:down\n\n{drops}\n"
   return block, schema

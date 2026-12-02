@@ -1,0 +1,28 @@
+{
+  "llm": "deepseek-r1:1.5b-qwen-distill-q8_0",
+  "schema": "biblio",
+  "db": "sqlite",
+  "budget": 3,
+  "metrics": {
+    "table_accuracy": 0.9,
+    "column_accuracy": 1.0,
+    "data_type_accuracy": 0.8958,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 0.1111,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.9892,
+    "recall": 0.8762,
+    "f1": 0.9293,
+    "counts": {
+      "expected_tables": 10,
+      "generated_tables": 10,
+      "missing_tables": 1,
+      "extra_tables": 1,
+      "missing_columns": 0,
+      "extra_columns": 0,
+      "type_mismatches": 5,
+      "pk_mismatches": 0,
+      "fk_mismatches": 9
+    }
+  }
+}

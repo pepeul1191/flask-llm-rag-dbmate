@@ -1,0 +1,42 @@
+{
+  "llm": "deepseek-r1:1.5b-qwen-distill-q8_0",
+  "schema": "innova",
+  "db": "postgres",
+  "reps": [
+    {
+      "rep": 1,
+      "ta": 0.0,
+      "fk": null,
+      "full": 0.0,
+      "secs": 27.5
+    },
+    {
+      "rep": 2,
+      "ta": 0.5427,
+      "fk": 0.0,
+      "full": 0.0,
+      "secs": 16.9
+    },
+    {
+      "rep": 3,
+      "ta": 0.5427,
+      "fk": 0.0,
+      "full": 0.0,
+      "secs": 16.9
+    },
+    {
+      "rep": 4,
+      "ta": 0.5427,
+      "fk": 0.0,
+      "full": 0.0,
+      "secs": 16.9
+    },
+    {
+      "rep": 5,
+      "ta": 0.5427,
+      "fk": 0.0,
+      "full": 0.0,
+      "secs": 17.0
+    }
+  ]
+}

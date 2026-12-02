@@ -1,0 +1,60 @@
+{
+  "schema": "northwind",
+  "db": "sqlite",
+  "ts": "2026-12-01T20:00:12.535203",
+  "puml": "schemas/northwind.puml",
+  "expected_tables": [
+    "customers",
+    "employees",
+    "suppliers",
+    "categories",
+    "products",
+    "shippers",
+    "orders",
+    "order_details"
+  ],
+  "expected_fks": 8,
+  "order": [
+    "customers",
+    "employees",
+    "suppliers",
+    "categories",
+    "shippers",
+    "products",
+    "orders",
+    "order_details"
+  ],
+  "url": "sqlite:///home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/exec_runs/exec_northwind.db",
+  "files": [
+    "20261202000001_customers.sql",
+    "20261202000002_employees.sql",
+    "20261202000003_suppliers.sql",
+    "20261202000004_categories.sql",
+    "20261202000005_shippers.sql",
+    "20261202000006_products.sql",
+    "20261202000007_orders.sql",
+    "20261202000008_order_details.sql"
+  ],
+  "up_rc": 0,
+  "up_log_tail": "yees.sql in 17.110004ms\nApplying: 20261202000003_suppliers.sql\nApplied: 20261202000003_suppliers.sql in 17.051655ms\nApplying: 20261202000004_categories.sql\nApplied: 20261202000004_categories.sql in 16.957311ms\nApplying: 20261202000005_shippers.sql\nApplied: 20261202000005_shippers.sql in 14.219745ms\nApplying: 20261202000006_products.sql\nApplied: 20261202000006_products.sql in 17.373702ms\nApplying: 20261202000007_orders.sql\nApplied: 20261202000007_orders.sql in 13.332302ms\nApplying: 20261202000008_order_details.sql\nApplied: 20261202000008_order_details.sql in 17.112218ms\nWriting: ./db/schema.sql",
+  "created_tables": [
+    "categories",
+    "customers",
+    "employees",
+    "order_details",
+    "orders",
+    "products",
+    "shippers",
+    "suppliers"
+  ],
+  "created_fks": 8,
+  "tables_ok": true,
+  "missing": [],
+  "extra": [],
+  "down_steps": 8,
+  "down_ok": true,
+  "residual_tables": [],
+  "rollback_ok": true,
+  "ok": true,
+  "seconds": 0.6
+}

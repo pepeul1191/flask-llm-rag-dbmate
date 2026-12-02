@@ -1,0 +1,16 @@
+schema,db,up_ok,tables_created,tables_expected,fks_created,fks_expected,down_ok,residual,seconds
+basico,mysql,1,6,6,9,9,1,0,1.9
+basico,postgres,1,6,6,9,9,1,0,1.4
+basico,sqlite,1,6,6,9,9,1,0,0.4
+biblio,mysql,1,10,10,9,9,1,0,3.0
+biblio,postgres,1,10,10,9,9,1,0,1.6
+biblio,sqlite,1,10,10,9,9,1,0,0.6
+innova,mysql,1,19,19,10,10,1,0,5.1
+innova,postgres,1,19,19,10,10,1,0,3.0
+innova,sqlite,1,19,19,10,10,1,0,1.2
+northwind,mysql,1,8,8,8,8,1,0,2.5
+northwind,postgres,1,8,8,8,8,1,0,1.7
+northwind,sqlite,1,8,8,8,8,1,0,0.6
+postulaciones,mysql,1,22,22,27,27,1,0,6.5
+postulaciones,postgres,1,22,22,27,27,1,0,3.5
+postulaciones,sqlite,1,22,22,27,27,1,0,1.4
