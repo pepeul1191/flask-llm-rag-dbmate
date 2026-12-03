@@ -1,0 +1,71 @@
+{
+  "provider": "ollama",
+  "model": "qwen2.5:7b",
+  "schema": "innova",
+  "db": "postgres",
+  "mode": "rag_validation",
+  "rep": 1,
+  "status": "ok",
+  "n_gens": 4,
+  "iters": 0,
+  "selected_iter": 0,
+  "num_ctx": 4096,
+  "metrics": {
+    "table_accuracy": 0.7895,
+    "column_accuracy": 0.8261,
+    "data_type_accuracy": 1.0,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 1.0,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.9603,
+    "recall": 0.9098,
+    "f1": 0.9344,
+    "counts": {
+      "expected_tables": 19,
+      "generated_tables": 16,
+      "missing_tables": 4,
+      "extra_tables": 1,
+      "missing_columns": 12,
+      "extra_columns": 0,
+      "type_mismatches": 0,
+      "pk_mismatches": 0,
+      "fk_mismatches": 5
+    }
+  },
+  "prompt_tokens": 8831,
+  "output_tokens": 3747,
+  "max_prompt_tokens": 2381,
+  "max_output_tokens": 989,
+  "elapsed_s": 318.399,
+  "calls": [
+    {
+      "tag": "ollama",
+      "prompt_tokens": 1889,
+      "output_tokens": 892,
+      "elapsed_s": 73.324,
+      "attempts": 1
+    },
+    {
+      "tag": "ollama",
+      "prompt_tokens": 2183,
+      "output_tokens": 918,
+      "elapsed_s": 77.724,
+      "attempts": 1
+    },
+    {
+      "tag": "ollama",
+      "prompt_tokens": 2381,
+      "output_tokens": 989,
+      "elapsed_s": 85.552,
+      "attempts": 1
+    },
+    {
+      "tag": "ollama",
+      "prompt_tokens": 2378,
+      "output_tokens": 948,
+      "elapsed_s": 81.799,
+      "attempts": 1
+    }
+  ],
+  "timestamp": "2026-12-02T16:04:35"
+}

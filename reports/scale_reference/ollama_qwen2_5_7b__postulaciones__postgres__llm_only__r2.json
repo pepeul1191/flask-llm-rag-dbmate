@@ -1,0 +1,50 @@
+{
+  "provider": "ollama",
+  "model": "qwen2.5:7b",
+  "schema": "postulaciones",
+  "db": "postgres",
+  "mode": "llm_only",
+  "rep": 2,
+  "status": "ok",
+  "n_gens": 1,
+  "iters": 0,
+  "selected_iter": 0,
+  "num_ctx": 4096,
+  "metrics": {
+    "table_accuracy": 1.0,
+    "column_accuracy": 1.0,
+    "data_type_accuracy": 1.0,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 1.0,
+    "full_schema_accuracy": 1.0,
+    "precision": 0.9962,
+    "recall": 1.0,
+    "f1": 0.9981,
+    "counts": {
+      "expected_tables": 22,
+      "generated_tables": 22,
+      "missing_tables": 0,
+      "extra_tables": 0,
+      "missing_columns": 0,
+      "extra_columns": 0,
+      "type_mismatches": 0,
+      "pk_mismatches": 0,
+      "fk_mismatches": 1
+    }
+  },
+  "prompt_tokens": 2303,
+  "output_tokens": 1536,
+  "max_prompt_tokens": 2303,
+  "max_output_tokens": 1536,
+  "elapsed_s": 97.968,
+  "calls": [
+    {
+      "tag": "ollama",
+      "prompt_tokens": 2303,
+      "output_tokens": 1536,
+      "elapsed_s": 97.968,
+      "attempts": 1
+    }
+  ],
+  "timestamp": "2026-12-02T16:18:22"
+}

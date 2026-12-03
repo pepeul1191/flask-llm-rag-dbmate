@@ -1,0 +1,71 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "schema": "innova",
+  "db": "postgres",
+  "mode": "rag_validation",
+  "rep": 2,
+  "status": "ok",
+  "n_gens": 4,
+  "iters": 1,
+  "selected_iter": 1,
+  "num_ctx": 4096,
+  "metrics": {
+    "table_accuracy": 1.0,
+    "column_accuracy": 1.0,
+    "data_type_accuracy": 1.0,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 1.0,
+    "full_schema_accuracy": 1.0,
+    "precision": 0.8824,
+    "recall": 1.0,
+    "f1": 0.9375,
+    "counts": {
+      "expected_tables": 19,
+      "generated_tables": 19,
+      "missing_tables": 0,
+      "extra_tables": 0,
+      "missing_columns": 0,
+      "extra_columns": 16,
+      "type_mismatches": 0,
+      "pk_mismatches": 0,
+      "fk_mismatches": 6
+    }
+  },
+  "prompt_tokens": 8951,
+  "output_tokens": 4990,
+  "max_prompt_tokens": 2340,
+  "max_output_tokens": 1415,
+  "elapsed_s": 14.081,
+  "calls": [
+    {
+      "tag": "gemini",
+      "prompt_tokens": 1989,
+      "output_tokens": 928,
+      "elapsed_s": 2.746,
+      "attempts": 1
+    },
+    {
+      "tag": "gemini",
+      "prompt_tokens": 2340,
+      "output_tokens": 1415,
+      "elapsed_s": 3.789,
+      "attempts": 1
+    },
+    {
+      "tag": "gemini",
+      "prompt_tokens": 2338,
+      "output_tokens": 1237,
+      "elapsed_s": 3.535,
+      "attempts": 1
+    },
+    {
+      "tag": "gemini",
+      "prompt_tokens": 2284,
+      "output_tokens": 1410,
+      "elapsed_s": 4.011,
+      "attempts": 1
+    }
+  ],
+  "timestamp": "2026-12-02T22:13:18"
+}
