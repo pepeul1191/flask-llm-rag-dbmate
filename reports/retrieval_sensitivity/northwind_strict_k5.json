@@ -1,0 +1,402 @@
+{
+  "schema": "northwind",
+  "rule": "strict",
+  "K": 5,
+  "puml": "/home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/schemas/northwind.puml",
+  "benchmark": "benchmarks/northwind_retrieval.json",
+  "summary": {
+    "MAP": 0.8719,
+    "MAP+": 0.8719,
+    "MRR": 0.9375,
+    "Top1": 0.875,
+    "P@K": 0.2875,
+    "R@K": 1.0,
+    "NDCG@K": 0.9218,
+    "P@5": 0.2875,
+    "R@5": 1.0,
+    "NDCG@5": 0.9218,
+    "n_queries": 16,
+    "n_zero_ap": 0,
+    "min_ap": 0.5,
+    "mean_rel": 1.4375,
+    "max_rel": 2
+  },
+  "timestamp": "2026-12-03T04:43:10",
+  "per_query": [
+    {
+      "query": "What are the columns of the customers entity?",
+      "retrieved": [
+        0,
+        6,
+        5,
+        4,
+        2
+      ],
+      "relevant": [
+        0
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the employees entity?",
+      "retrieved": [
+        1,
+        6,
+        0,
+        4,
+        8
+      ],
+      "relevant": [
+        1
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the suppliers entity?",
+      "retrieved": [
+        2,
+        4,
+        6,
+        7,
+        5
+      ],
+      "relevant": [
+        2
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the categories entity?",
+      "retrieved": [
+        3,
+        4,
+        6,
+        7,
+        0
+      ],
+      "relevant": [
+        3
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the products entity?",
+      "retrieved": [
+        4,
+        7,
+        8,
+        6,
+        2
+      ],
+      "relevant": [
+        4
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the shippers entity?",
+      "retrieved": [
+        5,
+        6,
+        2,
+        0,
+        4
+      ],
+      "relevant": [
+        5
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the orders entity?",
+      "retrieved": [
+        7,
+        6,
+        4,
+        8,
+        5
+      ],
+      "relevant": [
+        6
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 0.5,
+      "RR": 0.5,
+      "NDCG@K": 0.6309,
+      "Top1": 0.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 0.6309
+    },
+    {
+      "query": "What are the columns of the order_details entity?",
+      "retrieved": [
+        7,
+        6,
+        8,
+        4,
+        3
+      ],
+      "relevant": [
+        7
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is customers related to orders?",
+      "retrieved": [
+        6,
+        8,
+        7,
+        0,
+        5
+      ],
+      "relevant": [
+        0,
+        6
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.75,
+      "RR": 1.0,
+      "NDCG@K": 0.8772,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.8772
+    },
+    {
+      "query": "How is employees related to orders?",
+      "retrieved": [
+        6,
+        8,
+        7,
+        5,
+        1
+      ],
+      "relevant": [
+        1,
+        6
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.7,
+      "RR": 1.0,
+      "NDCG@K": 0.8503,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.8503
+    },
+    {
+      "query": "How is employees related to employees?",
+      "retrieved": [
+        8,
+        1,
+        6,
+        0,
+        2
+      ],
+      "relevant": [
+        1
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 0.5,
+      "RR": 0.5,
+      "NDCG@K": 0.6309,
+      "Top1": 0.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 0.6309
+    },
+    {
+      "query": "How is suppliers related to products?",
+      "retrieved": [
+        2,
+        4,
+        8,
+        7,
+        5
+      ],
+      "relevant": [
+        2,
+        4
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is categories related to products?",
+      "retrieved": [
+        4,
+        8,
+        3,
+        7,
+        2
+      ],
+      "relevant": [
+        3,
+        4
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is products related to order_details?",
+      "retrieved": [
+        7,
+        8,
+        4,
+        6,
+        2
+      ],
+      "relevant": [
+        4,
+        7
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is shippers related to orders?",
+      "retrieved": [
+        6,
+        5,
+        8,
+        7,
+        2
+      ],
+      "relevant": [
+        5,
+        6
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is orders related to order_details?",
+      "retrieved": [
+        7,
+        8,
+        6,
+        4,
+        2
+      ],
+      "relevant": [
+        6,
+        7
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    }
+  ]
+}

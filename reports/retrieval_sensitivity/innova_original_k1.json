@@ -1,0 +1,588 @@
+{
+  "schema": "innova",
+  "rule": "original",
+  "K": 1,
+  "puml": "/home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/schemas/innova.puml",
+  "benchmark": "benchmarks/innova_retrieval.json",
+  "summary": {
+    "MAP": 0.8276,
+    "MAP+": 0.8276,
+    "MRR": 1.0,
+    "Top1": 1.0,
+    "P@K": 1.0,
+    "R@K": 0.8276,
+    "NDCG@K": 1.0,
+    "P@5": 0.2,
+    "R@5": 0.8276,
+    "NDCG@5": 0.8666,
+    "n_queries": 29,
+    "n_zero_ap": 0,
+    "min_ap": 0.5,
+    "mean_rel": 1.3448,
+    "max_rel": 2
+  },
+  "timestamp": "2026-12-03T04:43:13",
+  "per_query": [
+    {
+      "query": "What are the columns of the document_types entity?",
+      "retrieved": [
+        0
+      ],
+      "relevant": [
+        0
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the industries entity?",
+      "retrieved": [
+        1
+      ],
+      "relevant": [
+        1
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the specialisms entity?",
+      "retrieved": [
+        2
+      ],
+      "relevant": [
+        2
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the carrere_grades entity?",
+      "retrieved": [
+        3
+      ],
+      "relevant": [
+        3
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the carreres entity?",
+      "retrieved": [
+        4
+      ],
+      "relevant": [
+        4
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the program_types entity?",
+      "retrieved": [
+        5
+      ],
+      "relevant": [
+        5
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the dni_types entity?",
+      "retrieved": [
+        6
+      ],
+      "relevant": [
+        6
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the nations entity?",
+      "retrieved": [
+        7
+      ],
+      "relevant": [
+        7
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the periods entity?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        8
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the programs entity?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the phases entity?",
+      "retrieved": [
+        10
+      ],
+      "relevant": [
+        10
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the participants entity?",
+      "retrieved": [
+        11
+      ],
+      "relevant": [
+        11
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the internals entity?",
+      "retrieved": [
+        12
+      ],
+      "relevant": [
+        12
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the externals entity?",
+      "retrieved": [
+        13
+      ],
+      "relevant": [
+        13
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the workers entity?",
+      "retrieved": [
+        14
+      ],
+      "relevant": [
+        14
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the external_workers entity?",
+      "retrieved": [
+        15
+      ],
+      "relevant": [
+        15
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the internal_workers entity?",
+      "retrieved": [
+        16
+      ],
+      "relevant": [
+        16
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the mentors entity?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        17
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the mentors_spcialisms entity?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        18
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is carreres related to carrere_grades?",
+      "retrieved": [
+        3
+      ],
+      "relevant": [
+        3,
+        4
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is programs related to periods?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        8,
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is programs related to program_types?",
+      "retrieved": [
+        5
+      ],
+      "relevant": [
+        5,
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is phases related to programs?",
+      "retrieved": [
+        10
+      ],
+      "relevant": [
+        9,
+        10
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is participants related to dni_types?",
+      "retrieved": [
+        11
+      ],
+      "relevant": [
+        6,
+        11
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is participants related to nations?",
+      "retrieved": [
+        11
+      ],
+      "relevant": [
+        7,
+        11
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is internals related to carreres?",
+      "retrieved": [
+        12
+      ],
+      "relevant": [
+        4,
+        12
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is internals related to periods?",
+      "retrieved": [
+        12
+      ],
+      "relevant": [
+        8,
+        12
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is mentors_spcialisms related to mentors?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        17,
+        18
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is mentors_spcialisms related to specialisms?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        2,
+        18
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    }
+  ]
+}

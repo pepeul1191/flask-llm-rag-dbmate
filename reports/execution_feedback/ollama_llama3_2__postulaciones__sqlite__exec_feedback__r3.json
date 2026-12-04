@@ -1,0 +1,92 @@
+{
+  "provider": "ollama",
+  "model": "llama3.2",
+  "schema": "postulaciones",
+  "db": "sqlite",
+  "arm": "exec_feedback",
+  "rep": 3,
+  "status": "ok",
+  "exec_ok": true,
+  "exec_error": "",
+  "attempts": 2,
+  "attempts_detail": [
+    {
+      "i": 0,
+      "exec_ok": false,
+      "error": "OperationalError: duplicate column name: created"
+    },
+    {
+      "i": 1,
+      "exec_ok": true,
+      "error": ""
+    }
+  ],
+  "iters": 0,
+  "n_gens": 2,
+  "num_ctx": 4096,
+  "metrics_first": {
+    "table_accuracy": 0.9091,
+    "column_accuracy": 1.0,
+    "data_type_accuracy": 0.9189,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 1.0,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.9673,
+    "recall": 0.9634,
+    "f1": 0.9653,
+    "counts": {
+      "expected_tables": 22,
+      "generated_tables": 20,
+      "missing_tables": 2,
+      "extra_tables": 0,
+      "missing_columns": 0,
+      "extra_columns": 1,
+      "type_mismatches": 9,
+      "pk_mismatches": 0,
+      "fk_mismatches": 7
+    }
+  },
+  "metrics": {
+    "table_accuracy": 1.0,
+    "column_accuracy": 0.8487,
+    "data_type_accuracy": 1.0,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 0.8519,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.9783,
+    "recall": 0.9109,
+    "f1": 0.9434,
+    "counts": {
+      "expected_tables": 22,
+      "generated_tables": 22,
+      "missing_tables": 0,
+      "extra_tables": 0,
+      "missing_columns": 18,
+      "extra_columns": 1,
+      "type_mismatches": 0,
+      "pk_mismatches": 0,
+      "fk_mismatches": 8
+    }
+  },
+  "prompt_tokens": 6357,
+  "output_tokens": 3691,
+  "max_prompt_tokens": 3240,
+  "elapsed_s": 127.406,
+  "calls": [
+    {
+      "tag": "ollama",
+      "prompt_tokens": 3117,
+      "output_tokens": 2458,
+      "elapsed_s": 79.723,
+      "attempts": 1
+    },
+    {
+      "tag": "ollama",
+      "prompt_tokens": 3240,
+      "output_tokens": 1233,
+      "elapsed_s": 47.683,
+      "attempts": 1
+    }
+  ],
+  "timestamp": "2026-12-03T17:49:34"
+}

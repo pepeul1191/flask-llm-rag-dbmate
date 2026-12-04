@@ -1,0 +1,49 @@
+{
+  "provider": "ollama",
+  "model": "llama3.2",
+  "schema": "innova",
+  "db": "postgres",
+  "arm": "rag_k3",
+  "rep": 1,
+  "status": "ok",
+  "n_gens": 1,
+  "num_ctx": 4096,
+  "ctx_overflow": false,
+  "metrics": {
+    "table_accuracy": 0.8947,
+    "column_accuracy": 0.7838,
+    "data_type_accuracy": 1.0,
+    "primary_key_accuracy": 1.0,
+    "foreign_key_accuracy": 0.9,
+    "full_schema_accuracy": 0.0,
+    "precision": 0.8389,
+    "recall": 0.8803,
+    "f1": 0.8591,
+    "counts": {
+      "expected_tables": 19,
+      "generated_tables": 17,
+      "missing_tables": 2,
+      "extra_tables": 0,
+      "missing_columns": 16,
+      "extra_columns": 20,
+      "type_mismatches": 0,
+      "pk_mismatches": 0,
+      "fk_mismatches": 5
+    }
+  },
+  "prompt_tokens": 1439,
+  "output_tokens": 977,
+  "max_prompt_tokens": 1439,
+  "max_output_tokens": 977,
+  "elapsed_s": 30.896,
+  "calls": [
+    {
+      "tag": "ollama",
+      "prompt_tokens": 1439,
+      "output_tokens": 977,
+      "elapsed_s": 30.896,
+      "attempts": 1
+    }
+  ],
+  "timestamp": "2026-12-03T05:13:28"
+}

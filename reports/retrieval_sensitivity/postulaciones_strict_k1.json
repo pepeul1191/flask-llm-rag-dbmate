@@ -1,0 +1,985 @@
+{
+  "schema": "postulaciones",
+  "rule": "strict",
+  "K": 1,
+  "puml": "/home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/schemas/postulaciones.puml",
+  "benchmark": "benchmarks/postulaciones_retrieval.json",
+  "summary": {
+    "MAP": 0.551,
+    "MAP+": 0.7105,
+    "MRR": 0.7755,
+    "Top1": 0.7755,
+    "P@K": 0.7755,
+    "R@K": 0.551,
+    "NDCG@K": 0.7755,
+    "P@5": 0.1551,
+    "R@5": 0.551,
+    "NDCG@5": 0.6018,
+    "n_queries": 49,
+    "n_zero_ap": 11,
+    "min_ap": 0.0,
+    "mean_rel": 1.551,
+    "max_rel": 2
+  },
+  "timestamp": "2026-12-03T04:43:32",
+  "per_query": [
+    {
+      "query": "What are the columns of the carrers entity?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        0
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the profiles entity?",
+      "retrieved": [
+        1
+      ],
+      "relevant": [
+        1
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the semesters entity?",
+      "retrieved": [
+        2
+      ],
+      "relevant": [
+        2
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the skills entity?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        3
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the skill_levels entity?",
+      "retrieved": [
+        16
+      ],
+      "relevant": [
+        4
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the status_applications_students entity?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        5
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the workdays entity?",
+      "retrieved": [
+        6
+      ],
+      "relevant": [
+        6
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the modalities entity?",
+      "retrieved": [
+        7
+      ],
+      "relevant": [
+        7
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the districts entity?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        8
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the users entity?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the students entity?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        10
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the enterprises entity?",
+      "retrieved": [
+        11
+      ],
+      "relevant": [
+        11
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the applications entity?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        12
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the experiences entity?",
+      "retrieved": [
+        13
+      ],
+      "relevant": [
+        13
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the links entity?",
+      "retrieved": [
+        14
+      ],
+      "relevant": [
+        14
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the logs entity?",
+      "retrieved": [
+        15
+      ],
+      "relevant": [
+        15
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the students_skills_skill_levels entity?",
+      "retrieved": [
+        16
+      ],
+      "relevant": [
+        16
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the applications_skills entity?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        17
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the applications_carrers entity?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        18
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the students_applications_saved entity?",
+      "retrieved": [
+        19
+      ],
+      "relevant": [
+        19
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the applications_students entity?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        20
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the applications_students_reviews entity?",
+      "retrieved": [
+        21
+      ],
+      "relevant": [
+        21
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is users related to profiles?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        1,
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is students related to carrers?",
+      "retrieved": [
+        5
+      ],
+      "relevant": [
+        0,
+        10
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "How is students related to semesters?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        2,
+        10
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "How is students related to districts?",
+      "retrieved": [
+        10
+      ],
+      "relevant": [
+        8,
+        10
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is enterprises related to users?",
+      "retrieved": [
+        11
+      ],
+      "relevant": [
+        9,
+        11
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is enterprises related to districts?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        8,
+        11
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications related to semesters?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        2,
+        12
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "How is applications related to enterprises?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        11,
+        12
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "How is applications related to modalities?",
+      "retrieved": [
+        7
+      ],
+      "relevant": [
+        7,
+        12
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications related to districts?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        8,
+        12
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications related to workdays?",
+      "retrieved": [
+        6
+      ],
+      "relevant": [
+        6,
+        12
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is experiences related to students?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        10,
+        13
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "How is links related to students?",
+      "retrieved": [
+        14
+      ],
+      "relevant": [
+        10,
+        14
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is logs related to users?",
+      "retrieved": [
+        15
+      ],
+      "relevant": [
+        9,
+        15
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is students_skills_skill_levels related to students?",
+      "retrieved": [
+        16
+      ],
+      "relevant": [
+        10,
+        16
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is students_skills_skill_levels related to skills?",
+      "retrieved": [
+        16
+      ],
+      "relevant": [
+        3,
+        16
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is students_skills_skill_levels related to skill_levels?",
+      "retrieved": [
+        16
+      ],
+      "relevant": [
+        4,
+        16
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_skills related to skills?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        3,
+        17
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_skills related to applications?",
+      "retrieved": [
+        17
+      ],
+      "relevant": [
+        12,
+        17
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_carrers related to carrers?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        0,
+        18
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_carrers related to applications?",
+      "retrieved": [
+        18
+      ],
+      "relevant": [
+        12,
+        18
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is students_applications_saved related to students?",
+      "retrieved": [
+        19
+      ],
+      "relevant": [
+        10,
+        19
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is students_applications_saved related to applications?",
+      "retrieved": [
+        19
+      ],
+      "relevant": [
+        12,
+        19
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_students related to students?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        10,
+        20
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_students related to applications?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        12,
+        20
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_students related to status_applications_students?",
+      "retrieved": [
+        20
+      ],
+      "relevant": [
+        5,
+        20
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is applications_students_reviews related to applications_students?",
+      "retrieved": [
+        21
+      ],
+      "relevant": [
+        20,
+        21
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    }
+  ]
+}

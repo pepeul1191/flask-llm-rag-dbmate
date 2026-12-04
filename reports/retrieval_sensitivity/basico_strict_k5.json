@@ -1,0 +1,381 @@
+{
+  "schema": "basico",
+  "rule": "strict",
+  "K": 5,
+  "puml": "/home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/schemas/basico.puml",
+  "benchmark": "benchmarks/basico_retrieval.json",
+  "summary": {
+    "MAP": 0.81,
+    "MAP+": 0.81,
+    "MRR": 0.9333,
+    "Top1": 0.8667,
+    "P@K": 0.32,
+    "R@K": 1.0,
+    "NDCG@K": 0.8905,
+    "P@5": 0.32,
+    "R@5": 1.0,
+    "NDCG@5": 0.8905,
+    "n_queries": 15,
+    "n_zero_ap": 0,
+    "min_ap": 0.5,
+    "mean_rel": 1.6,
+    "max_rel": 2
+  },
+  "timestamp": "2026-12-03T04:42:58",
+  "per_query": [
+    {
+      "query": "What are the columns of the users entity?",
+      "retrieved": [
+        4,
+        0,
+        5,
+        1,
+        2
+      ],
+      "relevant": [
+        0
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 0.5,
+      "RR": 0.5,
+      "NDCG@K": 0.6309,
+      "Top1": 0.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 0.6309
+    },
+    {
+      "query": "What are the columns of the systems entity?",
+      "retrieved": [
+        4,
+        1,
+        2,
+        5,
+        3
+      ],
+      "relevant": [
+        1
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 0.5,
+      "RR": 0.5,
+      "NDCG@K": 0.6309,
+      "Top1": 0.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 0.6309
+    },
+    {
+      "query": "What are the columns of the roles entity?",
+      "retrieved": [
+        2,
+        3,
+        1,
+        0,
+        4
+      ],
+      "relevant": [
+        2
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the permissions entity?",
+      "retrieved": [
+        3,
+        5,
+        2,
+        1,
+        0
+      ],
+      "relevant": [
+        3
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the systems_users entity?",
+      "retrieved": [
+        4,
+        5,
+        1,
+        2,
+        0
+      ],
+      "relevant": [
+        4
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the systems_users_permissions entity?",
+      "retrieved": [
+        5,
+        4,
+        3,
+        0,
+        2
+      ],
+      "relevant": [
+        5
+      ],
+      "hits": 1,
+      "P@K": 0.2,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is roles related to systems?",
+      "retrieved": [
+        2,
+        5,
+        3,
+        4,
+        1
+      ],
+      "relevant": [
+        1,
+        2
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.7,
+      "RR": 1.0,
+      "NDCG@K": 0.8503,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.8503
+    },
+    {
+      "query": "How is permissions related to roles?",
+      "retrieved": [
+        3,
+        5,
+        2,
+        0,
+        1
+      ],
+      "relevant": [
+        2,
+        3
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is permissions related to roles?",
+      "retrieved": [
+        3,
+        5,
+        2,
+        0,
+        1
+      ],
+      "relevant": [
+        2,
+        3
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is systems_users related to users?",
+      "retrieved": [
+        4,
+        5,
+        0,
+        1,
+        2
+      ],
+      "relevant": [
+        0,
+        4
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is systems_users related to systems?",
+      "retrieved": [
+        4,
+        5,
+        1,
+        2,
+        0
+      ],
+      "relevant": [
+        1,
+        4
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is systems_users related to users?",
+      "retrieved": [
+        4,
+        5,
+        0,
+        1,
+        2
+      ],
+      "relevant": [
+        0,
+        4
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    },
+    {
+      "query": "How is systems_users_permissions related to systems?",
+      "retrieved": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "relevant": [
+        1,
+        5
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.7,
+      "RR": 1.0,
+      "NDCG@K": 0.8503,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.8503
+    },
+    {
+      "query": "How is systems_users_permissions related to users?",
+      "retrieved": [
+        5,
+        4,
+        3,
+        0,
+        2
+      ],
+      "relevant": [
+        0,
+        5
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.75,
+      "RR": 1.0,
+      "NDCG@K": 0.8772,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.8772
+    },
+    {
+      "query": "How is systems_users_permissions related to permissions?",
+      "retrieved": [
+        5,
+        4,
+        3,
+        0,
+        2
+      ],
+      "relevant": [
+        3,
+        5
+      ],
+      "hits": 2,
+      "P@K": 0.4,
+      "R@K": 1.0,
+      "AP": 0.8333,
+      "RR": 1.0,
+      "NDCG@K": 0.9197,
+      "Top1": 1.0,
+      "P@5": 0.4,
+      "R@5": 1.0,
+      "NDCG@5": 0.9197
+    }
+  ]
+}

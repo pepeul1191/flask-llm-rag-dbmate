@@ -1,0 +1,397 @@
+{
+  "schema": "biblio",
+  "rule": "strict",
+  "K": 1,
+  "puml": "/home/pepe/Documents/UNMSM/2025-2/Semanario de Tesis 3/herramienta/schemas/biblio.puml",
+  "benchmark": "benchmarks/biblio_retrieval.json",
+  "summary": {
+    "MAP": 0.5789,
+    "MAP+": 0.7333,
+    "MRR": 0.7895,
+    "Top1": 0.7895,
+    "P@K": 0.7895,
+    "R@K": 0.5789,
+    "NDCG@K": 0.7895,
+    "P@5": 0.1579,
+    "R@5": 0.5789,
+    "NDCG@5": 0.6266,
+    "n_queries": 19,
+    "n_zero_ap": 4,
+    "min_ap": 0.0,
+    "mean_rel": 1.4737,
+    "max_rel": 2
+  },
+  "timestamp": "2026-12-03T04:43:03",
+  "per_query": [
+    {
+      "query": "What are the columns of the users entity?",
+      "retrieved": [
+        0
+      ],
+      "relevant": [
+        0
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the countries entity?",
+      "retrieved": [
+        1
+      ],
+      "relevant": [
+        1
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the devices entity?",
+      "retrieved": [
+        2
+      ],
+      "relevant": [
+        2
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the books entity?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        3
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the publishers entity?",
+      "retrieved": [
+        4
+      ],
+      "relevant": [
+        4
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the authors entity?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        5
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the genres entity?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        6
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "What are the columns of the reviews entity?",
+      "retrieved": [
+        7
+      ],
+      "relevant": [
+        7
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the books_authors entity?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        8
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "What are the columns of the books_genres entity?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 1.0,
+      "AP": 1.0,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 1.0,
+      "NDCG@5": 1.0
+    },
+    {
+      "query": "How is users related to countries?",
+      "retrieved": [
+        1
+      ],
+      "relevant": [
+        0,
+        1
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is devices related to users?",
+      "retrieved": [
+        2
+      ],
+      "relevant": [
+        0,
+        2
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is books related to publishers?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        3,
+        4
+      ],
+      "hits": 0,
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "AP": 0.0,
+      "RR": 0.0,
+      "NDCG@K": 0.0,
+      "Top1": 0.0,
+      "P@5": 0.0,
+      "R@5": 0.0,
+      "NDCG@5": 0.0
+    },
+    {
+      "query": "How is reviews related to users?",
+      "retrieved": [
+        7
+      ],
+      "relevant": [
+        0,
+        7
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is reviews related to books?",
+      "retrieved": [
+        7
+      ],
+      "relevant": [
+        3,
+        7
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is books_authors related to books?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        3,
+        8
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is books_authors related to authors?",
+      "retrieved": [
+        8
+      ],
+      "relevant": [
+        5,
+        8
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is books_genres related to books?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        3,
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    },
+    {
+      "query": "How is books_genres related to genres?",
+      "retrieved": [
+        9
+      ],
+      "relevant": [
+        6,
+        9
+      ],
+      "hits": 1,
+      "P@K": 1.0,
+      "R@K": 0.5,
+      "AP": 0.5,
+      "RR": 1.0,
+      "NDCG@K": 1.0,
+      "Top1": 1.0,
+      "P@5": 0.2,
+      "R@5": 0.5,
+      "NDCG@5": 0.6131
+    }
+  ]
+}
